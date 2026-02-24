@@ -1,0 +1,2105 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="세브란스 HIS3 EMR 시스템 코드베이스 문서">
+      
+      
+      
+      
+        <link rel="prev" href="../deploy/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.2">
+    
+    
+      
+        <title>용어 사전 - HIS3 개발자 문서</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#glossary" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="HIS3 개발자 문서" class="md-header__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            HIS3 개발자 문서
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              용어 사전
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  홈
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../architecture/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  아키텍처 개요
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../modules/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  모듈 구조
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../server-layer/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  서버 레이어
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../client-layer/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  클라이언트/UI
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../database/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  데이터베이스
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../common-framework/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  공통 프레임워크
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../deploy/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  배포/빌드
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  용어 사전
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="HIS3 개발자 문서" class="md-nav__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    HIS3 개발자 문서
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    홈
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    아키텍처 개요
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    모듈 구조
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../server-layer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    서버 레이어
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../client-layer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    클라이언트/UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../database/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    데이터베이스
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../common-framework/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    공통 프레임워크
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deploy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    배포/빌드
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    용어 사전
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    용어 사전
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#a-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A-C
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A-C">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#adm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ADM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#afe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AFE
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#akr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AKR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#amt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AMT
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BLO
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#c-e" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C-E
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="C-E">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#car" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cdr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CDR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ced" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CED
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CEL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#com" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        COM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        COP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#csr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CSR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cti" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CTI
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D-H
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="D-H">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#di" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DI
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DMS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EDIS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#em" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#emr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EMR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#far" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FAR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#h-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        H-M
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="H-M">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hea" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HEA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#his" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HIS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#inf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        INF
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#inj" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        INJ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LAB
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MAS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#md" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-s" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O-S
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="O-S">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#oz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OZ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#saf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SAF
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sam" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SAM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#y-z" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Y-Z
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Y-Z">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#yi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        YI
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#yuhs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        YUHS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#zz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ZZ
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        아키텍처 용어
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="아키텍처 용어">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        네임스페이스 규칙
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        파일 확장자
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#a-c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A-C
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A-C">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#adm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ADM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#afe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AFE
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#akr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AKR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#amt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AMT
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#blo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        BLO
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#c-e" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C-E
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="C-E">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#car" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cdr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CDR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ced" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CED
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CEL
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#com" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        COM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        COP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#csr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CSR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cti" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CTI
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D-H
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="D-H">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#di" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DI
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DMS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EDIS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#em" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#emr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        EMR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#far" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FAR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#h-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        H-M
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="H-M">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hea" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HEA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#his" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HIS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        HP
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#inf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        INF
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#inj" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        INJ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LAB
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MAS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#md" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MR
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#o-s" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        O-S
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="O-S">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#oz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OZ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#saf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SAF
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sam" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SAM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#y-z" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Y-Z
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Y-Z">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#yi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        YI
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#yuhs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        YUHS
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#zz" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ZZ
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        아키텍처 용어
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="아키텍처 용어">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        네임스페이스 규칙
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        파일 확장자
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="glossary">용어 사전 (Glossary)<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h1>
+<p>병원정보시스템 코드베이스에서 사용되는 주요 용어와 약어를 정리한 사전입니다.</p>
+<div class="admonition info">
+<p class="admonition-title">참고사항</p>
+<p>이 용어 사전은 실제 코드베이스 분석을 통해 추출된 용어들을 포함하고 있습니다. 
+코드베이스 크기: <strong>12.29GB</strong>, C# 파일: <strong>77,227개</strong></p>
+</div>
+<h2 id="a-c">A-C<a class="headerlink" href="#a-c" title="Permanent link">&para;</a></h2>
+<h3 id="adm">ADM<a class="headerlink" href="#adm" title="Permanent link">&para;</a></h3>
+<p><strong>Administration</strong> - 관리 모듈을 의미합니다.
+- 위치: <code>src/Mr/Client/Adm/</code>
+- 역할: 의무기록 시스템의 관리 기능</p>
+<h3 id="afe">AFE<a class="headerlink" href="#afe" title="Permanent link">&para;</a></h3>
+<p><strong>Admission Front End</strong> - 접수 프론트엔드 모듈입니다.
+- 위치: <code>src/Hp/Client/Afe/</code>
+- 역할: 원무 시스템의 접수 관련 UI</p>
+<h3 id="akr">AKR<a class="headerlink" href="#akr" title="Permanent link">&para;</a></h3>
+<p><strong>의무기록 관련 모듈</strong>입니다.
+- 위치: <code>src/Md/Client/Akr/</code>
+- 역할: 의료진용 의무기록 기능</p>
+<h3 id="amt">AMT<a class="headerlink" href="#amt" title="Permanent link">&para;</a></h3>
+<p><strong>Amount/Administration Management Tool</strong> - 금액 또는 관리 도구입니다.
+- 위치: <code>src/Mr/Client/Amt/</code>
+- 역할: 의무기록 시스템의 금액 관리</p>
+<h3 id="blo">BLO<a class="headerlink" href="#blo" title="Permanent link">&para;</a></h3>
+<p><strong>Blood</strong> - 혈액 관련 모듈입니다.
+- 위치: <code>src/Sp/Client/Blo/</code>
+- 역할: 특수진료 시스템의 혈액 관리</p>
+<h2 id="c-e">C-E<a class="headerlink" href="#c-e" title="Permanent link">&para;</a></h2>
+<h3 id="car">CAR<a class="headerlink" href="#car" title="Permanent link">&para;</a></h3>
+<p><strong>Cardiology</strong> - 심장내과 관련 모듈입니다.
+- 위치: <code>src/Mr/Client/Car/</code>
+- 역할: 의무기록 시스템의 심장내과 기능</p>
+<h3 id="cdr">CDR<a class="headerlink" href="#cdr" title="Permanent link">&para;</a></h3>
+<p><strong>Clinical Data Repository</strong> - 임상 데이터 저장소입니다.
+- 위치: <code>src/Mr/Client/Cdr/</code>
+- 역할: 임상 데이터 관리 및 조회</p>
+<h3 id="ced">CED<a class="headerlink" href="#ced" title="Permanent link">&para;</a></h3>
+<p><strong>Clinical Emergency Department</strong> - 응급의학과 관련 모듈입니다.
+- 위치: <code>src/Md/Client/Ced/</code>
+- 역할: 의료진용 응급의학과 기능</p>
+<h3 id="cel">CEL<a class="headerlink" href="#cel" title="Permanent link">&para;</a></h3>
+<p><strong>Cell/Laboratory</strong> - 세포 또는 검사실 관련 모듈입니다.
+- 위치: <code>src/Sp/Client/Cel/</code>
+- 역할: 특수진료의 검사실 기능</p>
+<h3 id="cm">CM<a class="headerlink" href="#cm" title="Permanent link">&para;</a></h3>
+<p><strong>Common Management</strong> - 공통 관리 모듈입니다.
+- 위치: 
+  - <code>src/His3.Server/Cm/</code>
+  - <code>src/His3.Model/Cm/</code>
+  - <code>src/His3.Transfer/Cm/</code>
+- 역할: 시스템 전반의 공통 기능</p>
+<h3 id="com">COM<a class="headerlink" href="#com" title="Permanent link">&para;</a></h3>
+<p><strong>Communication</strong> - 통신 또는 공통 모듈입니다.
+- 위치: 다수 모듈에서 사용 (<code>Md/Client/Com/</code>, <code>Hp/Client/Com/</code> 등)
+- 역할: 모듈 간 통신 및 공통 기능</p>
+<h3 id="cop">COP<a class="headerlink" href="#cop" title="Permanent link">&para;</a></h3>
+<p><strong>Clinical Operation</strong> - 임상 운영 모듈입니다.
+- 위치: <code>src/Mr/Client/Cop/</code>
+- 역할: 의무기록의 임상 운영 관리</p>
+<h3 id="csr">CSR<a class="headerlink" href="#csr" title="Permanent link">&para;</a></h3>
+<p><strong>Customer Service Representative</strong> - 고객 서비스 관리입니다.
+- 위치: 최상위 폴더 <code>CSRManage/</code>
+- 역할: 고객 서비스 관리 시스템</p>
+<h3 id="cti">CTI<a class="headerlink" href="#cti" title="Permanent link">&para;</a></h3>
+<p><strong>Computer Telephony Integration</strong> - 컴퓨터 전화 통합 시스템입니다.
+- 위치: <code>src/Hp/Client/Cti/</code>
+- 역할: 원무 시스템의 전화 통합 기능</p>
+<h2 id="d-h">D-H<a class="headerlink" href="#d-h" title="Permanent link">&para;</a></h2>
+<h3 id="di">DI<a class="headerlink" href="#di" title="Permanent link">&para;</a></h3>
+<p><strong>Display Interface</strong> - 디스플레이 인터페이스입니다.
+- 위치: <code>src/YI_DI/</code>, <code>src/SC_DI/</code>
+- 역할: 전광판 및 디스플레이 시스템</p>
+<h3 id="dms">DMS<a class="headerlink" href="#dms" title="Permanent link">&para;</a></h3>
+<p><strong>Document Management System</strong> - 문서 관리 시스템입니다.
+- 위치: <code>src/Hp/Client/Dms/</code>, <code>src/OZReport/DMS/</code>
+- 역할: 문서 관리 및 리포팅</p>
+<h3 id="edis">EDIS<a class="headerlink" href="#edis" title="Permanent link">&para;</a></h3>
+<p><strong>Emergency Department Information System</strong> - 응급실 정보 시스템입니다.
+- 위치: <code>src/Hp/Client/Edis/</code>
+- 역할: 원무 시스템의 응급실 관리</p>
+<h3 id="em">EM<a class="headerlink" href="#em" title="Permanent link">&para;</a></h3>
+<p><strong>Emergency Medicine</strong> - 응급의학과 모듈입니다.
+- 위치: <code>src/Hp/Client/Em/</code>
+- 역할: 원무 시스템의 응급의학 기능</p>
+<h3 id="emr">EMR<a class="headerlink" href="#emr" title="Permanent link">&para;</a></h3>
+<p><strong>Electronic Medical Record</strong> - 전자의무기록입니다.
+- 위치: <code>src/Common/His3.Common.EmrShell/</code>
+- 역할: 전자의무기록 셸 응용프로그램</p>
+<h3 id="far">FAR<a class="headerlink" href="#far" title="Permanent link">&para;</a></h3>
+<p><strong>Pharmacy</strong> - 약국 관련 모듈입니다.
+- 위치: <code>src/Md/Client/Far/</code>
+- 역할: 의료진용 약국 기능</p>
+<h2 id="h-m">H-M<a class="headerlink" href="#h-m" title="Permanent link">&para;</a></h2>
+<h3 id="hea">HEA<a class="headerlink" href="#hea" title="Permanent link">&para;</a></h3>
+<p><strong>Health</strong> - 건강 관리 모듈입니다.
+- 위치: <code>src/Sp/Client/Hea/</code>
+- 역할: 특수진료의 건강 관리 기능</p>
+<h3 id="his">HIS<a class="headerlink" href="#his" title="Permanent link">&para;</a></h3>
+<p><strong>Hospital Information System</strong> - 병원정보시스템의 약자입니다.
+- 전체 시스템의 기본 개념
+- 주요 구성: His3.Server, His3.Model, His3.Transfer</p>
+<h3 id="hp">HP<a class="headerlink" href="#hp" title="Permanent link">&para;</a></h3>
+<p><strong>Hospital Process</strong> - 원무 관련 모듈입니다.
+- 위치: 
+  - <code>src/Hp/</code> (원무 클라이언트)
+  - <code>src/His3.Server/Hp/</code> (원무 서버)
+  - <code>src/His3.Model/Hp/</code> (원무 모델)
+- 역할: 원무 업무 처리</p>
+<h3 id="inf">INF<a class="headerlink" href="#inf" title="Permanent link">&para;</a></h3>
+<p><strong>Information</strong> - 정보 관리 모듈입니다.
+- 위치: <code>src/Md/Client/Inf/</code>
+- 역할: 의료진용 정보 관리</p>
+<h3 id="inj">INJ<a class="headerlink" href="#inj" title="Permanent link">&para;</a></h3>
+<p><strong>Injection</strong> - 주사 관련 모듈입니다.
+- 위치: <code>src/Sp/Client/Inj/</code>
+- 역할: 특수진료의 주사 관리</p>
+<h3 id="lab">LAB<a class="headerlink" href="#lab" title="Permanent link">&para;</a></h3>
+<p><strong>Laboratory</strong> - 검사실 모듈입니다.
+- 위치: <code>src/Sp/Client/Lab/</code>
+- 역할: 특수진료의 검사실 기능</p>
+<h3 id="mas">MAS<a class="headerlink" href="#mas" title="Permanent link">&para;</a></h3>
+<p><strong>Master</strong> - 마스터 데이터 관리 모듈입니다.
+- 위치: <code>src/Md/Client/Mas/</code>
+- 역할: 의료진용 마스터 데이터 관리</p>
+<h3 id="md">MD<a class="headerlink" href="#md" title="Permanent link">&para;</a></h3>
+<p><strong>Medical Doctor</strong> - 의료진 관련 모듈입니다.
+- 위치: 
+  - <code>src/Md/</code> (의료진 클라이언트)
+  - <code>src/His3.Server/Md/</code> (의료진 서버)
+  - <code>src/His3.Model/Md/</code> (의료진 모델)
+- 역할: 의료진 업무 처리</p>
+<h3 id="mr">MR<a class="headerlink" href="#mr" title="Permanent link">&para;</a></h3>
+<p><strong>Medical Record</strong> - 의무기록 모듈입니다.
+- 위치: 
+  - <code>src/Mr/</code> (의무기록 클라이언트)
+  - <code>src/His3.Server/Mr/</code> (의무기록 서버)
+  - <code>src/His3.Model/Mr/</code> (의무기록 모델)
+- 역할: 의무기록 관리</p>
+<h2 id="o-s">O-S<a class="headerlink" href="#o-s" title="Permanent link">&para;</a></h2>
+<h3 id="oz">OZ<a class="headerlink" href="#oz" title="Permanent link">&para;</a></h3>
+<p><strong>OZ Report</strong> - OZ 리포트 시스템입니다.
+- 위치: <code>src/OZReport/</code>
+- 파일 형식: <code>.ozr</code> (1,843개 파일)
+- 역할: 리포트 생성 및 출력</p>
+<h3 id="saf">SAF<a class="headerlink" href="#saf" title="Permanent link">&para;</a></h3>
+<p><strong>System Application Framework</strong> - 시스템 애플리케이션 프레임워크입니다.
+- 위치: <code>src/Common/SAF.Client.Core/</code>
+- 역할: IoC 컨테이너 및 핵심 프레임워크</p>
+<h3 id="sam">SAM<a class="headerlink" href="#sam" title="Permanent link">&para;</a></h3>
+<p><strong>Sample</strong> - 샘플 및 템플릿 모듈입니다.
+- 위치: <code>src/Sam/</code>
+- 역할: 개발용 샘플 코드 및 UI 템플릿</p>
+<h3 id="sp">SP<a class="headerlink" href="#sp" title="Permanent link">&para;</a></h3>
+<p><strong>Special Process</strong> - 특수진료 모듈입니다.
+- 위치: 
+  - <code>src/Sp/</code> (특수진료 클라이언트)
+  - <code>src/His3.Server/Sp/</code> (특수진료 서버)
+  - <code>src/His3.Model/Sp/</code> (특수진료 모델)
+- 역할: 특수 진료 업무 처리</p>
+<h2 id="y-z">Y-Z<a class="headerlink" href="#y-z" title="Permanent link">&para;</a></h2>
+<h3 id="yi">YI<a class="headerlink" href="#yi" title="Permanent link">&para;</a></h3>
+<p><strong>Yonsei Interface</strong> - 연세대 인터페이스 시스템입니다.
+- 위치: <code>src/YI_DI/</code>, <code>src/YI_SeveranceDisplay/</code>
+- 역할: 세브란스병원 전용 디스플레이 시스템</p>
+<h3 id="yuhs">YUHS<a class="headerlink" href="#yuhs" title="Permanent link">&para;</a></h3>
+<p><strong>Yonsei University Health System</strong> - 연세대학교 의료원입니다.
+- 위치: 다수 디스플레이 관련 모듈
+- 예시: <code>YUHS.Emboard.Client</code>, <code>YUHS.Emboard.MediaWall.Client</code></p>
+<h3 id="zz">ZZ<a class="headerlink" href="#zz" title="Permanent link">&para;</a></h3>
+<p><strong>System Utilities</strong> - 시스템 유틸리티 모듈입니다.
+- 위치: 
+  - <code>src/His3.Server/Zz/</code>
+  - <code>src/His3.Model/Zz/</code>
+  - <code>src/His3.Transfer/Zz/</code>
+- 역할: 시스템 레벨 유틸리티 및 공통 기능</p>
+<h2 id="_1">아키텍처 용어<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<div class="admonition tip">
+<p class="admonition-title">모듈 구조 이해</p>
+<p>HIS3 시스템은 클라이언트-서버 아키텍처를 따르며, 각 업무 영역별로 모듈이 분리되어 있습니다.</p>
+</div>
+<pre class="mermaid"><code>graph TB
+    A[HIS3 System] --&gt; B[Client Modules]
+    A --&gt; C[Server Modules]
+    A --&gt; D[Model/Transfer]
+    A --&gt; E[Common Libraries]
+
+    B --&gt; B1[Hp - 원무]
+    B --&gt; B2[Md - 의료진]
+    B --&gt; B3[Mr - 의무기록]
+    B --&gt; B4[Sp - 특수진료]
+
+    C --&gt; C1[His3.Server]
+    D --&gt; D1[His3.Model]
+    D --&gt; D2[His3.Transfer]
+
+    E --&gt; E1[His3.Common.*]
+    E --&gt; E2[SAF.Client.Core]</code></pre>
+<h3 id="_2">네임스페이스 규칙<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>His3.{Module}.Server.{SubModule}</code>: 서버 로직</li>
+<li><code>His3.{Module}.Client.{SubModule}</code>: 클라이언트 UI</li>
+<li><code>His3.Common.{Utility}</code>: 공통 유틸리티</li>
+<li><code>Useverance3.{Module}</code>: 세브란스 전용 모듈</li>
+</ul>
+<h3 id="_3">파일 확장자<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>확장자</th>
+<th>설명</th>
+<th>개수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>.cs</code></td>
+<td>C# 소스 코드</td>
+<td>77,227개</td>
+</tr>
+<tr>
+<td><code>.xaml</code></td>
+<td>WPF UI 마크업</td>
+<td>7,520개</td>
+</tr>
+<tr>
+<td><code>.sql</code></td>
+<td>SQL 스크립트</td>
+<td>93,452개</td>
+</tr>
+<tr>
+<td><code>.ozr</code></td>
+<td>OZ Report 파일</td>
+<td>1,843개</td>
+</tr>
+<tr>
+<td><code>.resx</code></td>
+<td>리소스 파일</td>
+<td>997개</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">주의사항</p>
+<p>일부 용어는 병원 특화 용어이므로, 의료진 및 원무진과의 협업 시 정확한 의미 확인이 필요합니다.</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

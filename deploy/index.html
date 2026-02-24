@@ -1,0 +1,1798 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="세브란스 HIS3 EMR 시스템 코드베이스 문서">
+      
+      
+      
+      
+        <link rel="prev" href="../common-framework/">
+      
+      
+        <link rel="next" href="../glossary/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.2">
+    
+    
+      
+        <title>배포/빌드 - HIS3 개발자 문서</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="HIS3 개발자 문서" class="md-header__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            HIS3 개발자 문서
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              배포/빌드
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  홈
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../architecture/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  아키텍처 개요
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../modules/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  모듈 구조
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../server-layer/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  서버 레이어
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../client-layer/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  클라이언트/UI
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../database/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  데이터베이스
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../common-framework/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  공통 프레임워크
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  배포/빌드
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../glossary/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  용어 사전
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="HIS3 개발자 문서" class="md-nav__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    HIS3 개발자 문서
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    홈
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    아키텍처 개요
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    모듈 구조
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../server-layer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    서버 레이어
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../client-layer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    클라이언트/UI
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../database/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    데이터베이스
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../common-framework/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    공통 프레임워크
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    배포/빌드
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    배포/빌드
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        프로젝트 구조
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="프로젝트 구조">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        디렉토리 구조
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        빌드 시스템
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="빌드 시스템">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 빌드 구성요소
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="주요 빌드 구성요소">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-his3deployconfignuspec" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. His3DeployConfigNuspec
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-his3deploylauncher" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. His3DeployLauncher
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        모듈별 빌드 구성
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="모듈별 빌드 구성">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-common" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 공통 모듈 (Common)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-his3server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 서버 모듈 (His3.Server)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-his3model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 데이터 모델 (His3.Model)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-his3transfer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 전송 계층 (His3.Transfer)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 프로세스
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="배포 프로세스">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 단계
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 전처리 단계
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 컴파일 단계
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 패키징 단계
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        환경별 배포 설정
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="환경별 배포 설정">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개발 환경
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        테스트 환경
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        운영 환경
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        빌드 스크립트 예제
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="빌드 스크립트 예제">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        전체 빌드 스크립트 구조
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#powershell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PowerShell 빌드 스크립트 템플릿
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 모니터링
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="배포 모니터링">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        로그 시스템
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        성능 메트릭
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        문제 해결
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="문제 해결">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        일반적인 빌드 오류
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 실패 대응
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    용어 사전
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개요
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        프로젝트 구조
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="프로젝트 구조">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        디렉토리 구조
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        빌드 시스템
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="빌드 시스템">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 빌드 구성요소
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="주요 빌드 구성요소">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-his3deployconfignuspec" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. His3DeployConfigNuspec
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-his3deploylauncher" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. His3DeployLauncher
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        모듈별 빌드 구성
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="모듈별 빌드 구성">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-common" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 공통 모듈 (Common)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-his3server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 서버 모듈 (His3.Server)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-his3model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 데이터 모델 (His3.Model)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-his3transfer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 전송 계층 (His3.Transfer)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 프로세스
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="배포 프로세스">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 단계
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 전처리 단계
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 컴파일 단계
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 패키징 단계
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        환경별 배포 설정
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="환경별 배포 설정">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개발 환경
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        테스트 환경
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        운영 환경
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        빌드 스크립트 예제
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="빌드 스크립트 예제">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        전체 빌드 스크립트 구조
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#powershell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PowerShell 빌드 스크립트 템플릿
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 모니터링
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="배포 모니터링">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        로그 시스템
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        성능 메트릭
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        문제 해결
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="문제 해결">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        일반적인 빌드 오류
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 실패 대응
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">배포 및 빌드<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h2 id="_2">개요<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>Severance HIS3 시스템은 대형 WPF 기반의 병원정보시스템으로, 총 12.29GB 규모의 대규모 코드베이스를 가지고 있습니다. 이 문서는 시스템의 빌드 및 배포 프로세스를 상세히 설명합니다.</p>
+<div class="admonition info">
+<p class="admonition-title">시스템 규모</p>
+<ul>
+<li><strong>총 프로젝트 크기</strong>: 12.29GB</li>
+<li><strong>C# 파일</strong>: 77,227개</li>
+<li><strong>XAML 파일</strong>: 7,520개</li>
+<li><strong>SQL 스크립트</strong>: 93,452개</li>
+<li><strong>주요 모듈</strong>: 15개</li>
+</ul>
+</div>
+<h2 id="_3">프로젝트 구조<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<h3 id="_4">디렉토리 구조<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>graph TD
+    A[Root] --&gt; B[src - 9.53GB]
+    A --&gt; C[Database - 840MB]
+    A --&gt; D[lib - 527MB]
+    A --&gt; E[전산자료 - 476MB]
+    A --&gt; F[test - 433MB]
+    A --&gt; G[tools - 388MB]
+    A --&gt; H[CSRManage - 198MB]
+    A --&gt; I[Document - 167MB]
+    A --&gt; J[build - 0.2MB]
+
+    B --&gt; B1[Common - 962MB]
+    B --&gt; B2[YI_DI - 4.8GB]
+    B --&gt; B3[YI_SeveranceDisplay - 2.7GB]
+    B --&gt; B4[His3.Server - 54MB]
+    B --&gt; B5[His3.Model - 45MB]</code></pre>
+<h2 id="_5">빌드 시스템<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<h3 id="_6">주요 빌드 구성요소<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<h4 id="1-his3deployconfignuspec">1. His3DeployConfigNuspec<a class="headerlink" href="#1-his3deployconfignuspec" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>크기</strong>: 90.7MB</li>
+<li><strong>역할</strong>: 배포 구성 및 NuGet 패키징</li>
+<li><strong>포함 라이브러리</strong>:</li>
+<li>AvalonEdit</li>
+<li>BarCodePrint</li>
+<li>BedsideMonitor</li>
+<li>BouncyCastle</li>
+<li>BrowserForPACS</li>
+<li>C1 컴포넌트</li>
+<li>Cdrs</li>
+</ul>
+<h4 id="2-his3deploylauncher">2. His3DeployLauncher<a class="headerlink" href="#2-his3deploylauncher" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>크기</strong>: 22.9MB</li>
+<li><strong>파일 수</strong>: C# 98개</li>
+<li><strong>구성요소</strong>:</li>
+<li>Event 처리</li>
+<li>Helpers 유틸리티</li>
+<li>Interface 정의</li>
+<li>Model 데이터 구조</li>
+<li>Log 시스템</li>
+</ul>
+<pre class="mermaid"><code>graph LR
+    A[His3DeployConfigNuspec] --&gt; B[NuGet 패키징]
+    C[His3DeployLauncher] --&gt; D[배포 실행]
+    E[build 디렉토리] --&gt; F[빌드 아티팩트]
+
+    B --&gt; G[배포 패키지]
+    D --&gt; G
+    F --&gt; G</code></pre>
+<h2 id="_7">모듈별 빌드 구성<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<h3 id="1-common">1. 공통 모듈 (Common)<a class="headerlink" href="#1-common" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>Common/
+├── His3.Common.Client.Utils/    # 클라이언트 유틸리티
+├── His3.Common.Core/           # 핵심 공통 기능
+├── His3.Common.EmergencyShell/ # 응급실 셸
+├── His3.Common.EmrShell/       # EMR 셸
+├── His3.Common.Executor/       # 실행기 (YuhsExecutor)
+├── His3.Common.GraphEx/        # 그래프 확장
+├── His3.Common.GridPrinter/    # 그리드 프린터
+└── His3.Common.Host32/         # 호스트 서비스
+</code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">공통 모듈 의존성</p>
+<p>Common 모듈은 962.3MB 규모로 모든 다른 모듈의 기반이 됩니다.
+- C# 파일: 1,456개
+- XAML 파일: 109개</p>
+</div>
+<h3 id="2-his3server">2. 서버 모듈 (His3.Server)<a class="headerlink" href="#2-his3server" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code>His3.Server/
+├── Cm/          # 공통 관리
+├── His3/        # 핵심 서버 로직
+├── HisMetaData/ # 메타데이터
+├── Hp/          # 원무 서버
+├── Md/          # 진료 서버
+├── Mr/          # 의무기록 서버
+├── Sp/          # 특수검사 서버
+└── Zz/          # 샘플 컨트롤러
+</code></pre></div>
+<h3 id="3-his3model">3. 데이터 모델 (His3.Model)<a class="headerlink" href="#3-his3model" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>크기</strong>: 45.1MB</li>
+<li><strong>C# 파일</strong>: 14,130개</li>
+<li><strong>구조</strong>: 각 도메인별 데이터 모델 정의</li>
+</ul>
+<h3 id="4-his3transfer">4. 전송 계층 (His3.Transfer)<a class="headerlink" href="#4-his3transfer" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>크기</strong>: 15.2MB</li>
+<li><strong>C# 파일</strong>: 26,164개</li>
+<li><strong>역할</strong>: 모듈 간 데이터 전송 계층</li>
+</ul>
+<h2 id="_8">배포 프로세스<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<h3 id="_9">배포 단계<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>flowchart TD
+    A[소스 코드] --&gt; B[빌드 시작]
+    B --&gt; C{모듈별 컴파일}
+
+    C --&gt; D1[Common 모듈]
+    C --&gt; D2[Server 모듈]
+    C --&gt; D3[Client 모듈]
+    C --&gt; D4[Display 모듈]
+
+    D1 --&gt; E[의존성 검증]
+    D2 --&gt; E
+    D3 --&gt; E
+    D4 --&gt; E
+
+    E --&gt; F[패키징]
+    F --&gt; G[His3DeployConfigNuspec]
+    G --&gt; H[NuGet 패키지 생성]
+    H --&gt; I[His3DeployLauncher]
+    I --&gt; J[배포 실행]
+
+    style A fill:#e1f5fe
+    style J fill:#c8e6c9</code></pre>
+<h3 id="1">1. 전처리 단계<a class="headerlink" href="#1" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>SQL 스크립트 검증</strong>: 93,452개의 SQL 파일 구문 검사</li>
+<li><strong>의존성 라이브러리 확인</strong>: lib 디렉토리 (527MB) 검증</li>
+<li><strong>리소스 파일 준비</strong>: 이미지, 설정 파일 정리</li>
+</ul>
+<h3 id="2">2. 컴파일 단계<a class="headerlink" href="#2" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>병렬 빌드</strong>: 모듈별 독립 컴파일</li>
+<li><strong>XAML 컴파일</strong>: 7,520개 XAML 파일 처리</li>
+<li><strong>리소스 임베딩</strong>: resx 파일 997개 처리</li>
+</ul>
+<h3 id="3">3. 패키징 단계<a class="headerlink" href="#3" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>NuGet 패키지 생성</strong>: His3DeployConfigNuspec 기반</li>
+<li><strong>의존성 해결</strong>: DLL 파일 2,016개 정리</li>
+<li><strong>설정 파일 통합</strong>: 환경별 구성 파일 준비</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">대형 모듈 주의사항</p>
+<p>YI_DI (4.8GB)와 YI_SeveranceDisplay (2.7GB) 모듈은 빌드 시간이 오래 걸릴 수 있습니다.</p>
+</div>
+<h2 id="_10">환경별 배포 설정<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<h3 id="_11">개발 환경<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="nt">환경</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Development</span>
+<span class="nt">데이터베이스</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">개발 DB (Database/ 840MB)</span>
+<span class="nt">로그 레벨</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Debug</span>
+<span class="nt">디버그 정보</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">포함</span>
+</code></pre></div>
+<h3 id="_12">테스트 환경<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="nt">환경</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Test</span>
+<span class="nt">데이터베이스</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">테스트 DB</span>
+<span class="nt">로그 레벨</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Information</span>
+<span class="nt">테스트 데이터</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">test/ 433MB 활용</span>
+</code></pre></div>
+<h3 id="_13">운영 환경<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="nt">환경</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Production</span>
+<span class="nt">데이터베이스</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">운영 DB</span>
+<span class="nt">로그 레벨</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Warning</span>
+<span class="nt">최적화</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">활성화</span>
+</code></pre></div>
+<h2 id="_14">빌드 스크립트 예제<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h2>
+<h3 id="_15">전체 빌드 스크립트 구조<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>graph TD
+    A[Build Script] --&gt; B[환경 변수 설정]
+    B --&gt; C[의존성 체크]
+    C --&gt; D[Common 모듈 빌드]
+    D --&gt; E[Server 모듈 빌드]
+    E --&gt; F[Client 모듈 빌드]
+    F --&gt; G[Display 모듈 빌드]
+    G --&gt; H[테스트 실행]
+    H --&gt; I[패키징]
+    I --&gt; J[배포 준비]</code></pre>
+<h3 id="powershell">PowerShell 빌드 스크립트 템플릿<a class="headerlink" href="#powershell" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="c"># His3 시스템 빌드 스크립트</span>
+<span class="k">param</span><span class="p">(</span>
+    <span class="no">[string]</span><span class="nv">$Environment</span> <span class="p">=</span> <span class="s2">&quot;Development&quot;</span><span class="p">,</span>
+    <span class="no">[string]</span><span class="nv">$Configuration</span> <span class="p">=</span> <span class="s2">&quot;Debug&quot;</span>
+<span class="p">)</span>
+
+<span class="c"># 1. 환경 설정</span>
+<span class="nb">Write-Host</span> <span class="s2">&quot;빌드 시작: $Environment 환경&quot;</span> <span class="n">-ForegroundColor</span> <span class="n">Green</span>
+
+<span class="c"># 2. Common 모듈 빌드 (962MB)</span>
+<span class="nb">Write-Host</span> <span class="s2">&quot;Common 모듈 빌드 중...&quot;</span> <span class="n">-ForegroundColor</span> <span class="n">Yellow</span>
+<span class="n">dotnet</span> <span class="n">build</span> <span class="n">src</span><span class="p">/</span><span class="n">Common</span><span class="p">/</span><span class="n">His3</span><span class="p">.</span><span class="n">Common</span><span class="p">.</span><span class="n">Core</span><span class="p">/</span>
+<span class="n">dotnet</span> <span class="n">build</span> <span class="n">src</span><span class="p">/</span><span class="n">Common</span><span class="p">/</span><span class="n">His3</span><span class="p">.</span><span class="n">Common</span><span class="p">.</span><span class="n">Client</span><span class="p">.</span><span class="n">Utils</span><span class="p">/</span>
+
+<span class="c"># 3. Server 모듈 빌드 (54MB)</span>
+<span class="nb">Write-Host</span> <span class="s2">&quot;Server 모듈 빌드 중...&quot;</span> <span class="n">-ForegroundColor</span> <span class="n">Yellow</span>
+<span class="n">dotnet</span> <span class="n">build</span> <span class="n">src</span><span class="p">/</span><span class="n">His3</span><span class="p">.</span><span class="n">Server</span><span class="p">/</span>
+
+<span class="c"># 4. Display 모듈 빌드 (대용량 주의)</span>
+<span class="nb">Write-Host</span> <span class="s2">&quot;Display 모듈 빌드 중...&quot;</span> <span class="n">-ForegroundColor</span> <span class="n">Yellow</span>
+<span class="c"># YI_DI: 4.8GB, YI_SeveranceDisplay: 2.7GB</span>
+
+<span class="nb">Write-Host</span> <span class="s2">&quot;빌드 완료&quot;</span> <span class="n">-ForegroundColor</span> <span class="n">Green</span>
+</code></pre></div>
+<h2 id="_16">배포 모니터링<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h2>
+<h3 id="_17">로그 시스템<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>His3DeployLauncher</strong>: 배포 실행 로그</li>
+<li><strong>Event 처리</strong>: 배포 이벤트 추적</li>
+<li><strong>오류 로그</strong>: 배포 실패 원인 분석</li>
+</ul>
+<h3 id="_18">성능 메트릭<a class="headerlink" href="#_18" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>pie title 모듈별 빌드 시간 비중
+    "YI_DI (4.8GB)" : 35
+    "YI_SeveranceDisplay (2.7GB)" : 25
+    "Common (962MB)" : 15
+    "기타 모듈들" : 25</code></pre>
+<div class="admonition tip">
+<p class="admonition-title">빌드 최적화 팁</p>
+<ol>
+<li><strong>증분 빌드</strong> 활용으로 빌드 시간 단축</li>
+<li><strong>병렬 빌드</strong> 설정으로 성능 향상</li>
+<li><strong>캐시 활용</strong>으로 의존성 해결 시간 단축</li>
+</ol>
+</div>
+<h2 id="_19">문제 해결<a class="headerlink" href="#_19" title="Permanent link">&para;</a></h2>
+<h3 id="_20">일반적인 빌드 오류<a class="headerlink" href="#_20" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>메모리 부족</strong>: 대용량 모듈 빌드 시 메모리 증설 필요</li>
+<li><strong>의존성 충돌</strong>: lib 디렉토리의 DLL 버전 확인</li>
+<li><strong>SQL 구문 오류</strong>: Database 디렉토리의 스크립트 검증</li>
+</ol>
+<h3 id="_21">배포 실패 대응<a class="headerlink" href="#_21" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>롤백 절차</strong>: 이전 버전으로 즉시 복구</li>
+<li><strong>로그 분석</strong>: His3DeployLauncher 로그 확인</li>
+<li><strong>단계별 검증</strong>: 모듈별 독립 배포 테스트</li>
+</ol>
+<p>이 문서는 Severance HIS3 시스템의 복잡한 빌드 및 배포 프로세스를 체계적으로 관리하기 위한 가이드입니다.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
