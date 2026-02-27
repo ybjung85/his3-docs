@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="세브란스 HIS3 EMR 시스템 코드베이스 문서">
+        <meta name="description" content="uSeverance HIS3 EMR System Codebase Reference">
       
       
       
@@ -14,7 +14,7 @@
         <link rel="prev" href="../database/">
       
       
-        <link rel="next" href="../deploy/">
+        <link rel="next" href="../model/">
       
       
         
@@ -25,7 +25,7 @@
     
     
       
-        <title>공통 프레임워크 - HIS3 개발자 문서</title>
+        <title>Common Framework (SAF) - HIS3 Developer Documentation</title>
       
     
     
@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#saf-common" class="md-skip">
+        <a href="#common-framework-saf" class="md-skip">
           콘텐츠로 이동
         </a>
       
@@ -90,7 +90,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="상단/헤더">
-    <a href=".." title="HIS3 개발자 문서" class="md-header__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+    <a href=".." title="HIS3 Developer Documentation" class="md-header__button md-logo" aria-label="HIS3 Developer Documentation" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -104,13 +104,13 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            HIS3 개발자 문서
+            HIS3 Developer Documentation
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              공통 프레임워크
+              Common Framework (SAF)
             
           </span>
         </div>
@@ -201,7 +201,7 @@
   
     
   
-  홈
+  Home
 
       </a>
     </li>
@@ -220,7 +220,7 @@
   
     
   
-  아키텍처 개요
+  Architecture
 
       </a>
     </li>
@@ -239,7 +239,7 @@
   
     
   
-  모듈 구조
+  Modules
 
       </a>
     </li>
@@ -258,7 +258,7 @@
   
     
   
-  서버 레이어
+  Server Layer
 
       </a>
     </li>
@@ -277,7 +277,7 @@
   
     
   
-  클라이언트/UI
+  Client/UI Layer
 
       </a>
     </li>
@@ -296,7 +296,7 @@
   
     
   
-  데이터베이스
+  Database
 
       </a>
     </li>
@@ -317,7 +317,64 @@
   
     
   
-  공통 프레임워크
+  Common Framework (SAF)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../model/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Data Model
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../dependencies/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Module Dependencies
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../api/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  API Reference
 
       </a>
     </li>
@@ -336,7 +393,7 @@
   
     
   
-  배포/빌드
+  Deploy/Build
 
       </a>
     </li>
@@ -355,7 +412,7 @@
   
     
   
-  용어 사전
+  Glossary
 
       </a>
     </li>
@@ -384,13 +441,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="HIS3 개발자 문서" class="md-nav__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+    <a href=".." title="HIS3 Developer Documentation" class="md-nav__button md-logo" aria-label="HIS3 Developer Documentation" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    HIS3 개발자 문서
+    HIS3 Developer Documentation
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -409,7 +466,7 @@
   <span class="md-ellipsis">
     
   
-    홈
+    Home
   
 
     
@@ -436,7 +493,7 @@
   <span class="md-ellipsis">
     
   
-    아키텍처 개요
+    Architecture
   
 
     
@@ -463,7 +520,7 @@
   <span class="md-ellipsis">
     
   
-    모듈 구조
+    Modules
   
 
     
@@ -490,7 +547,7 @@
   <span class="md-ellipsis">
     
   
-    서버 레이어
+    Server Layer
   
 
     
@@ -517,7 +574,7 @@
   <span class="md-ellipsis">
     
   
-    클라이언트/UI
+    Client/UI Layer
   
 
     
@@ -544,7 +601,7 @@
   <span class="md-ellipsis">
     
   
-    데이터베이스
+    Database
   
 
     
@@ -580,7 +637,7 @@
   <span class="md-ellipsis">
     
   
-    공통 프레임워크
+    Common Framework (SAF)
   
 
     
@@ -598,7 +655,7 @@
   <span class="md-ellipsis">
     
   
-    공통 프레임워크
+    Common Framework (SAF)
   
 
     
@@ -627,7 +684,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        개요
+        프레임워크 아키텍처
       
     </span>
   </a>
@@ -638,30 +695,69 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        아키텍처 구조
+        핵심 컴포넌트
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="핵심 컴포넌트">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-common-core" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Common Core 컴포넌트
       
     </span>
   </a>
   
 </li>
+        
+          <li class="md-nav__item">
+  <a href="#2-shell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Shell 프레임워크
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-executor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 실행기 프레임워크 (Executor)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
+  <a href="#saf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SAF 데이터 모델
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SAF 데이터 모델">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        핵심 모듈
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="핵심 모듈">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-his3commoncore" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. His3.Common.Core
+        기본 모델 구조
       
     </span>
   </a>
@@ -669,83 +765,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2-his3commonclientutils" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. His3.Common.Client.Utils
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3-safclientcore" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. SAF.Client.Core
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        주요 기능 모듈
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="주요 기능 모듈">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#shell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Shell 시스템
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Shell 시스템">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#emergency-shell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Emergency Shell
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#emr-shell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        EMR Shell
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#library-shell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Library Shell
+        주요 데이터 모델
       
     </span>
   </a>
@@ -756,129 +779,63 @@
     </nav>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        유틸리티 모듈
+        의존성 구조
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="유틸리티 모듈">
+    <nav class="md-nav" aria-label="의존성 구조">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#executor" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Executor
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#graphex" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        GraphEx
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#gridprinter" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        GridPrinter
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#host32" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Host32
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#ioc" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        IoC 컨테이너
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="IoC 컨테이너">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lightinject" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        LightInject 구현
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        클라이언트 모듈과의 관계
+        프로젝트 의존성 맵
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 의존성 관계
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_7" class="md-nav__link">
+  <a href="#_8" class="md-nav__link">
     <span class="md-ellipsis">
       
-        개발 가이드
+        확장 컴포넌트
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="개발 가이드">
+    <nav class="md-nav" aria-label="확장 컴포넌트">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_8" class="md-nav__link">
+  <a href="#1-graphex" class="md-nav__link">
     <span class="md-ellipsis">
       
-        공통 기능 사용
+        1. 그래프 확장 (GraphEx)
       
     </span>
   </a>
@@ -886,10 +843,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#shell_1" class="md-nav__link">
+  <a href="#2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Shell 개발
+        2. 호스트 서비스
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 그리드 및 인쇄
       
     </span>
   </a>
@@ -905,10 +873,55 @@
   <a href="#_9" class="md-nav__link">
     <span class="md-ellipsis">
       
-        성능 및 최적화
+        설정 및 초기화
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="설정 및 초기화">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#shell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shell 초기화 시퀀스
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개발 가이드라인
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개발 가이드라인">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#saf_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        새 모듈 개발시 SAF 활용
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -927,6 +940,87 @@
   
   
     <li class="md-nav__item">
+      <a href="../model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dependencies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module Dependencies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../deploy/" class="md-nav__link">
         
   
@@ -934,7 +1028,7 @@
   <span class="md-ellipsis">
     
   
-    배포/빌드
+    Deploy/Build
   
 
     
@@ -961,7 +1055,7 @@
   <span class="md-ellipsis">
     
   
-    용어 사전
+    Glossary
   
 
     
@@ -1004,7 +1098,7 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        개요
+        프레임워크 아키텍처
       
     </span>
   </a>
@@ -1015,30 +1109,69 @@
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        아키텍처 구조
+        핵심 컴포넌트
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="핵심 컴포넌트">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-common-core" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Common Core 컴포넌트
       
     </span>
   </a>
   
 </li>
+        
+          <li class="md-nav__item">
+  <a href="#2-shell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Shell 프레임워크
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-executor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 실행기 프레임워크 (Executor)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
+  <a href="#saf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SAF 데이터 모델
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SAF 데이터 모델">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        핵심 모듈
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="핵심 모듈">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#1-his3commoncore" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        1. His3.Common.Core
+        기본 모델 구조
       
     </span>
   </a>
@@ -1046,83 +1179,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2-his3commonclientutils" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        2. His3.Common.Client.Utils
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#3-safclientcore" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        3. SAF.Client.Core
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        주요 기능 모듈
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="주요 기능 모듈">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#shell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Shell 시스템
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Shell 시스템">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#emergency-shell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Emergency Shell
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#emr-shell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        EMR Shell
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#library-shell" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Library Shell
+        주요 데이터 모델
       
     </span>
   </a>
@@ -1133,129 +1193,63 @@
     </nav>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        유틸리티 모듈
+        의존성 구조
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="유틸리티 모듈">
+    <nav class="md-nav" aria-label="의존성 구조">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#executor" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Executor
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#graphex" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        GraphEx
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#gridprinter" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        GridPrinter
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#host32" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Host32
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#ioc" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        IoC 컨테이너
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="IoC 컨테이너">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#lightinject" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        LightInject 구현
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        클라이언트 모듈과의 관계
+        프로젝트 의존성 맵
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 의존성 관계
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#_7" class="md-nav__link">
+  <a href="#_8" class="md-nav__link">
     <span class="md-ellipsis">
       
-        개발 가이드
+        확장 컴포넌트
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="개발 가이드">
+    <nav class="md-nav" aria-label="확장 컴포넌트">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_8" class="md-nav__link">
+  <a href="#1-graphex" class="md-nav__link">
     <span class="md-ellipsis">
       
-        공통 기능 사용
+        1. 그래프 확장 (GraphEx)
       
     </span>
   </a>
@@ -1263,10 +1257,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#shell_1" class="md-nav__link">
+  <a href="#2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Shell 개발
+        2. 호스트 서비스
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 그리드 및 인쇄
       
     </span>
   </a>
@@ -1282,10 +1287,55 @@
   <a href="#_9" class="md-nav__link">
     <span class="md-ellipsis">
       
-        성능 및 최적화
+        설정 및 초기화
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="설정 및 초기화">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#shell" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shell 초기화 시퀀스
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개발 가이드라인
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="개발 가이드라인">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#saf_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        새 모듈 개발시 SAF 활용
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1306,179 +1356,428 @@
 
 
 
-<h1 id="saf-common">공통 프레임워크 (SAF / Common)<a class="headerlink" href="#saf-common" title="Permanent link">&para;</a></h1>
-<h2 id="_1">개요<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
-<p>세브란스 병원정보시스템(HIS3)의 공통 프레임워크는 SAF(Severance Application Framework)와 Common 모듈로 구성되어 있습니다. 이 프레임워크는 전체 시스템의 기반이 되는 공통 기능과 유틸리티를 제공합니다.</p>
+<h1 id="common-framework-saf">Common Framework (SAF)<a class="headerlink" href="#common-framework-saf" title="Permanent link">&para;</a></h1>
 <div class="admonition info">
-<p class="admonition-title">Common 모듈 규모</p>
-<ul>
-<li>크기: 962.3 MB</li>
-<li>C# 파일: 1,456개</li>
-<li>XAML 파일: 109개</li>
-</ul>
+<p class="admonition-title">개요</p>
+<p>SAF(Severance Application Framework)는 HIS3 시스템의 핵심 공통 프레임워크로, 모든 모듈에서 공유되는 기본 기능과 인프라를 제공합니다. 총 962.3MB의 규모로 1,456개의 C# 파일과 109개의 XAML 파일로 구성되어 있습니다.</p>
 </div>
-<h2 id="_2">아키텍처 구조<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<h2 id="_1">프레임워크 아키텍처<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <pre class="mermaid"><code>graph TB
-    subgraph "Common Framework"
-        A[His3.Common.Client.Utils] --&gt; B[His3.Common.Core]
-        C[His3.Common.EmergencyShell] --&gt; B
-        D[His3.Common.EmrShell] --&gt; B
-        E[His3.Common.Executor] --&gt; B
-        F[His3.Common.GraphEx] --&gt; B
-        G[His3.Common.GridPrinter] --&gt; B
-        H[His3.Common.Host32] --&gt; B
+    subgraph "SAF Core Framework"
+        SAFCore[SAF.Client.Core&lt;br/&gt;SAF.Model]
+        CommonCore[His3.Common.Core]
+        CommonUtils[His3.Common.Client.Utils]
     end
 
-    subgraph "SAF Components"
-        I[SAF.Client.Core]
-        J[IoC Container - LightInject]
-        K[LibraryShell]
+    subgraph "Shell Components"
+        EmrShell[His3.Common.EmrShell&lt;br/&gt;EMR 메인 셸]
+        EmergencyShell[His3.Common.EmergencyShell&lt;br/&gt;응급실 셸]
+        HostShell[His3.Common.HostShell&lt;br/&gt;호스트 셸]
+        LibraryShell[His3.Common.LibraryShell&lt;br/&gt;라이브러리 셸]
+    end
+
+    subgraph "Utility Components"
+        Executor[YuhsExecutor&lt;br/&gt;실행기]
+        GraphEx[His3.Common.GraphEx&lt;br/&gt;그래프 확장]
+        GridPrinter[His3.Common.GridPrinter&lt;br/&gt;그리드 인쇄]
+        Host32[His3.Common.Host32&lt;br/&gt;32비트 호스트]
+    end
+
+    subgraph "HIS3 Modules"
+        MD[Medical Module&lt;br/&gt;Md]
+        SP[Special Module&lt;br/&gt;Sp]  
+        HP[Hospital Module&lt;br/&gt;Hp]
+        MR[Medical Record&lt;br/&gt;Mr]
+    end
+
+    SAFCore --&gt; CommonCore
+    SAFCore --&gt; CommonUtils
+    CommonCore --&gt; EmrShell
+    CommonCore --&gt; EmergencyShell
+    CommonCore --&gt; HostShell
+    CommonUtils --&gt; LibraryShell
+
+    EmrShell --&gt; MD
+    EmrShell --&gt; SP
+    EmrShell --&gt; HP
+    EmrShell --&gt; MR
+
+    Executor --&gt; MD
+    Executor --&gt; SP
+    Executor --&gt; HP
+    GraphEx --&gt; MD
+    GridPrinter --&gt; SP</code></pre>
+<h2 id="_2">핵심 컴포넌트<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<h3 id="1-common-core">1. Common Core 컴포넌트<a class="headerlink" href="#1-common-core" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>프로젝트</th>
+<th>네임스페이스</th>
+<th>주요 기능</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>His3.Common.Core</code></td>
+<td><code>His3.Common.Core</code></td>
+<td>핵심 프레임워크 기능</td>
+</tr>
+<tr>
+<td><code>His3.Common.Client.Utils</code></td>
+<td><code>His3.Common.Client.Utils</code></td>
+<td>클라이언트 유틸리티</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">His3.Common.Core</p>
+<ul>
+<li>SAF.Client.Core, SAF.Model에 의존</li>
+<li>모든 HIS3 모듈의 기본 인프라 제공</li>
+<li>공통 데이터 모델 및 서비스 인터페이스 정의</li>
+</ul>
+</div>
+<h3 id="2-shell">2. Shell 프레임워크<a class="headerlink" href="#2-shell" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>classDiagram
+    class EmrShell {
+        +namespace His3.Common.EmrShell
+        +Properties: His3.Common.EmrShell.Properties
+        +InitializeShell()
+        +LoadModules()
+    }
+
+    class EmergencyShell {
+        +namespace His3.Common.EmergencyShell
+        +Properties: His3.Common.EmergencyShell.Properties
+        +InitializeEmergencyMode()
+        +HandleEmergencyWorkflow()
+    }
+
+    class HostShell {
+        +namespace His3.Common.HostShell
+        +Controllers: His3.Common.HostShell.Controllers
+        +ManageHostServices()
+        +HandleServerCommunication()
+    }
+
+    class LibraryShell {
+        +namespace His3.Common.Shell
+        +namespace His3.Common.LibraryShell
+        +LoadLibraries()
+        +ManageDependencies()
+    }
+
+    EmrShell --|&gt; BaseShell
+    EmergencyShell --|&gt; BaseShell
+    HostShell --|&gt; BaseShell
+    LibraryShell --|&gt; BaseShell</code></pre>
+<div class="admonition warning">
+<p class="admonition-title">Shell 컴포넌트 의존성</p>
+<p>각 Shell은 다음 의존성을 가집니다:
+- His3.Bridge
+- His3.Model.Client
+- His3.Model
+- His3.Transfer</p>
+</div>
+<h3 id="3-executor">3. 실행기 프레임워크 (Executor)<a class="headerlink" href="#3-executor" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>graph LR
+    subgraph "YuhsExecutor Framework"
+        ExecutorCore[YuhsExecutor&lt;br/&gt;Core Executor]
+        ExecutorCommon[YuhsExecutor.Common&lt;br/&gt;공통 기능]
+
+        subgraph "Site Specific"
+            Gangnam[YuhsExecutor.Gangnam&lt;br/&gt;강남세브란스]
+            Sinchon[YuhsExecutor.Sinchon&lt;br/&gt;신촌세브란스]
+            Yongin[YuhsExecutor.Yongin&lt;br/&gt;용인세브란스]
+        end
+    end
+
+    ExecutorCore --&gt; ExecutorCommon
+    ExecutorCommon --&gt; Gangnam
+    ExecutorCommon --&gt; Sinchon
+    ExecutorCommon --&gt; Yongin</code></pre>
+<div class="admonition note">
+<p class="admonition-title">사이트별 실행기</p>
+<p>각 병원별로 특화된 실행기를 제공:
+- <strong>강남세브란스</strong>: YuhsExecutor.Gangnam
+- <strong>신촌세브란스</strong>: YuhsExecutor.Sinchon<br />
+- <strong>용인세브란스</strong>: YuhsExecutor.Yongin</p>
+</div>
+<h2 id="saf">SAF 데이터 모델<a class="headerlink" href="#saf" title="Permanent link">&para;</a></h2>
+<h3 id="_3">기본 모델 구조<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>classDiagram
+    class SAFModel {
+        &lt;&lt;abstract&gt;&gt;
+        +Properties: Common
+        +ICloneable Interface
+        +Validation Methods
+    }
+
+    class ComCodeModel {
+        +DateTime RgtYmd
+        +DateTime LstUpdYmd
+        +bool Chk
+        +Inherits: SAF
+    }
+
+    class PreComOrdMain {
+        +string CRLotNo
+        +string CRMonth
+        +string CRHeight
+        +string ChosNo
+        +string NewChosNo
+        +Inherits: SAFModel, ICloneable
+    }
+
+    class OrdMainModel {
+        +string ChosNo
+        +string NewChosNo
+        +string UnitNo
+        +string NextOrdHm
+        +string LtrmOrdResnCd
+        +Inherits: SAFModel, ICloneable
+    }
+
+    class UcoltModel {
+        +IList~OrdTableModel~ OrdTableList
+        +string ALERT
+        +string ChosNo
+        +string TableName
+        +IList~OrdModel~ OrdList
+        +Inherits: SAFModel, His3
+    }
+
+    SAFModel &lt;|-- PreComOrdMain
+    SAFModel &lt;|-- OrdMainModel
+    SAFModel &lt;|-- UcoltModel
+    SAF &lt;|-- ComCodeModel</code></pre>
+<h3 id="_4">주요 데이터 모델<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>모델 클래스</th>
+<th>상속 관계</th>
+<th>주요 속성</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ComCodeModel</code></td>
+<td>SAF</td>
+<td>RgtYmd, LstUpdYmd, Chk</td>
+</tr>
+<tr>
+<td><code>PreComOrdMain</code></td>
+<td>SAFModel, ICloneable</td>
+<td>ChosNo, NewChosNo, CRLotNo</td>
+</tr>
+<tr>
+<td><code>OrdMainModel</code></td>
+<td>SAFModel, ICloneable</td>
+<td>ChosNo, UnitNo, NextOrdHm</td>
+</tr>
+<tr>
+<td><code>UcoltModel</code></td>
+<td>SAFModel, His3</td>
+<td>OrdTableList, ChosNo, OrdList</td>
+</tr>
+<tr>
+<td><code>SelectBarCodeData</code></td>
+<td>SAFModel</td>
+<td>OrdSeq, ChosNo, UnitNo</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">모델 명명 규칙</p>
+<ul>
+<li><strong>SAFModel</strong>: 기본 프레임워크 모델</li>
+<li><strong>SAF</strong>: 경량 모델 (주로 코드성 데이터)</li>
+<li><strong>His3</strong>: HIS3 시스템 특화 모델</li>
+</ul>
+</div>
+<h2 id="_5">의존성 구조<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<h3 id="_6">프로젝트 의존성 맵<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>graph TD
+    subgraph "SAF Core"
+        SAFCore[SAF.Client.Core&lt;br/&gt;SAF.Model]
+    end
+
+    subgraph "His3 Common"
+        CommonCore[His3.Common.Core]
+        CommonUtils[His3.Common.Client.Utils]
+        EmrShell[His3.Common.EmrShell]
+        EmergencyShell[His3.Common.EmergencyShell]
+    end
+
+    subgraph "His3 Infrastructure"
+        Bridge[His3.Bridge]
+        ModelClient[His3.Model.Client]
+        Model[His3.Model]
+        Transfer[His3.Transfer]
+        ServerData[His3.Server.Data]
     end
 
     subgraph "Client Modules"
-        L[Md - 진료]
-        M[Hp - 원무]
-        N[Mr - 의무기록]
-        O[Sp - 진단검사]
+        CmClient[His3.Cm.Client]
     end
 
-    B --&gt; L
-    B --&gt; M
-    B --&gt; N
-    B --&gt; O
-    I --&gt; B</code></pre>
-<h2 id="_3">핵심 모듈<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<h3 id="1-his3commoncore">1. His3.Common.Core<a class="headerlink" href="#1-his3commoncore" title="Permanent link">&para;</a></h3>
-<p>시스템의 핵심 기능을 제공하는 기본 모듈입니다.</p>
-<div class="highlight"><pre><span></span><code><span class="k">namespace</span><span class="w"> </span><span class="nn">His3.Common.Core</span>
-<span class="p">{</span>
-<span class="w">    </span><span class="c1">// 시스템 기본 기능 제공</span>
-<span class="p">}</span>
-</code></pre></div>
-<h3 id="2-his3commonclientutils">2. His3.Common.Client.Utils<a class="headerlink" href="#2-his3commonclientutils" title="Permanent link">&para;</a></h3>
-<p>클라이언트 측 유틸리티 기능을 제공합니다.</p>
-<div class="highlight"><pre><span></span><code><span class="k">namespace</span><span class="w"> </span><span class="nn">His3.Common.Client.Utils</span>
-<span class="p">{</span>
-<span class="w">    </span><span class="c1">// Excel I/O 확장 기능</span>
-<span class="w">    </span><span class="c1">// ExcelIOExtensions.cs</span>
-<span class="w">    </span><span class="k">using</span><span class="w"> </span><span class="nn">C1.WPF.FlexGrid</span><span class="p">;</span>
-<span class="w">    </span><span class="k">using</span><span class="w"> </span><span class="nn">His3.Cm.</span>
-<span class="p">}</span>
-</code></pre></div>
-<div class="admonition tip">
-<p class="admonition-title">Excel 처리 기능</p>
-<p>ExcelIOExtensions.cs에서 C1.WPF.FlexGrid를 활용한 Excel 입출력 기능을 제공합니다.</p>
-</div>
-<h3 id="3-safclientcore">3. SAF.Client.Core<a class="headerlink" href="#3-safclientcore" title="Permanent link">&para;</a></h3>
-<p>의존성 주입 컨테이너를 포함한 클라이언트 코어 기능입니다.</p>
-<div class="highlight"><pre><span></span><code><span class="cm">/*********************************************************************************</span>
-<span class="cm">    The MIT License (MIT)</span>
-<span class="cm">    Copyright (c) 2019 bernhard.richter@gmail.com</span>
+    SAFCore --&gt; CommonCore
+    CommonCore --&gt; EmrShell
+    CommonCore --&gt; EmergencyShell
 
-<span class="cm">    LightInject IoC Container 구현</span>
-<span class="cm">*********************************************************************************/</span>
+    CommonUtils --&gt; Bridge
+    CommonUtils --&gt; ModelClient
+    CommonUtils --&gt; Model
+    CommonUtils --&gt; Transfer
+
+    EmrShell --&gt; Bridge
+    EmrShell --&gt; ModelClient
+    EmrShell --&gt; Model
+    EmrShell --&gt; Transfer
+
+    CmClient --&gt; CommonUtils
+    CmClient --&gt; CommonCore</code></pre>
+<h3 id="_7">주요 의존성 관계<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">의존성 체인</p>
+<div class="highlight"><pre><span></span><code>His3.Cm.Client → His3.Common.Client.Utils → His3.Bridge
+              → His3.Common.Core → SAF.Client.Core
+              → His3.Common.Localize
+              → His3.Common.Resources
 </code></pre></div>
-<h2 id="_4">주요 기능 모듈<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
-<h3 id="shell">Shell 시스템<a class="headerlink" href="#shell" title="Permanent link">&para;</a></h3>
-<pre class="mermaid"><code>graph LR
-    A[EmergencyShell] --&gt; B[응급실 전용 Shell]
-    C[EmrShell] --&gt; D[EMR 전용 Shell]
-    E[LibraryShell] --&gt; F[공통 라이브러리 Shell]</code></pre>
-<h4 id="emergency-shell">Emergency Shell<a class="headerlink" href="#emergency-shell" title="Permanent link">&para;</a></h4>
-<ul>
-<li><strong>네임스페이스</strong>: <code>His3.Common.EmergencyShell</code></li>
-<li><strong>용도</strong>: 응급실 전용 Shell 환경</li>
-</ul>
-<h4 id="emr-shell">EMR Shell<a class="headerlink" href="#emr-shell" title="Permanent link">&para;</a></h4>
-<ul>
-<li><strong>네임스페이스</strong>: <code>His3.Common.EmrShell</code></li>
-<li><strong>용도</strong>: 전자의무기록 전용 Shell 환경</li>
-</ul>
-<h4 id="library-shell">Library Shell<a class="headerlink" href="#library-shell" title="Permanent link">&para;</a></h4>
-<ul>
-<li><strong>파일</strong>: <code>MainWindowViewModel.cs</code></li>
-<li><strong>작성자</strong>: 김도현</li>
-<li><strong>최초작성</strong>: 2016-03-31</li>
-<li><strong>용도</strong>: 공통 라이브러리 Shell 관리</li>
-</ul>
-<h3 id="_5">유틸리티 모듈<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
-<h4 id="executor">Executor<a class="headerlink" href="#executor" title="Permanent link">&para;</a></h4>
-<ul>
-<li><strong>네임스페이스</strong>: <code>YuhsExecutor</code></li>
-<li><strong>용도</strong>: 프로그램 실행 관리</li>
-</ul>
-<h4 id="graphex">GraphEx<a class="headerlink" href="#graphex" title="Permanent link">&para;</a></h4>
-<ul>
-<li><strong>네임스페이스</strong>: <code>His3.Common.GraphEx</code></li>
-<li><strong>용도</strong>: 그래프 및 차트 확장 기능</li>
-</ul>
-<h4 id="gridprinter">GridPrinter<a class="headerlink" href="#gridprinter" title="Permanent link">&para;</a></h4>
-<ul>
-<li><strong>네임스페이스</strong>: <code>His3.Common.GridPrinter</code></li>
-<li><strong>용도</strong>: 그리드 데이터 인쇄 기능</li>
-</ul>
-<h4 id="host32">Host32<a class="headerlink" href="#host32" title="Permanent link">&para;</a></h4>
-<ul>
-<li><strong>네임스페이스</strong>: <code>His3.Common.Host32</code>, <code>His3.Host32Server.Controllers</code></li>
-<li><strong>용도</strong>: 32비트 호스트 서비스 및 컨트롤러</li>
-</ul>
-<h2 id="ioc">IoC 컨테이너<a class="headerlink" href="#ioc" title="Permanent link">&para;</a></h2>
-<h3 id="lightinject">LightInject 구현<a class="headerlink" href="#lightinject" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><span class="c1">// MIT License 기반 경량 IoC 컨테이너</span>
-<span class="c1">// bernhard.richter@gmail.com 작성</span>
-<span class="c1">// 의존성 주입 관리</span>
-</code></pre></div>
+</div>
+<h2 id="_8">확장 컴포넌트<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<h3 id="1-graphex">1. 그래프 확장 (GraphEx)<a class="headerlink" href="#1-graphex" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>네임스페이스</th>
+<th>기능</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>His3.Common.GraphEx</code></td>
+<td>그래프 렌더링 및 차트 기능</td>
+</tr>
+<tr>
+<td><code>His3.Common.GraphEx.Properties</code></td>
+<td>그래프 설정 및 속성</td>
+</tr>
+</tbody>
+</table>
+<h3 id="2">2. 호스트 서비스<a class="headerlink" href="#2" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>컴포넌트</th>
+<th>네임스페이스</th>
+<th>역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>His3.Common.Host32</code></td>
+<td>His3.Common.Host32</td>
+<td>32비트 호스트 서비스</td>
+</tr>
+<tr>
+<td><code>His3.Common.HostShell</code></td>
+<td>His3.Common.HostShell</td>
+<td>호스트 셸 관리</td>
+</tr>
+</tbody>
+</table>
 <div class="admonition warning">
-<p class="admonition-title">라이선스 주의사항</p>
-<p>LightInject는 MIT 라이선스를 따르므로 상용 프로젝트에서도 안전하게 사용 가능합니다.</p>
+<p class="admonition-title">32비트 호환성</p>
+<p>His3.Common.Host32는 레거시 32비트 시스템과의 호환성을 위해 제공됩니다.</p>
 </div>
-<h2 id="_6">클라이언트 모듈과의 관계<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
-<pre class="mermaid"><code>graph TD
-    A[Common Framework] --&gt; B[Md - 진료 모듈]
-    A --&gt; C[Hp - 원무 모듈]  
-    A --&gt; D[Mr - 의무기록 모듈]
-    A --&gt; E[Sp - 진단검사 모듈]
+<h3 id="3">3. 그리드 및 인쇄<a class="headerlink" href="#3" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>classDiagram
+    class GridPrinter {
+        +namespace His3.Common.GridPrinter
+        +Properties His3.Common.GridPrinter.Properties
+        +PrintGrid()
+        +ConfigurePrintSettings()
+        +HandlePageLayout()
+    }
 
-    B --&gt; B1[4,459개 C# 파일&lt;br/&gt;2,163개 XAML 파일]
-    C --&gt; C1[2,708개 C# 파일&lt;br/&gt;999개 XAML 파일]
-    D --&gt; D1[4,339개 C# 파일&lt;br/&gt;1,685개 XAML 파일]
-    E --&gt; E1[3,514개 C# 파일&lt;br/&gt;1,706개 XAML 파일]</code></pre>
-<h2 id="_7">개발 가이드<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
-<h3 id="_8">공통 기능 사용<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><span class="c1">// Excel 처리 시</span>
-<span class="k">using</span><span class="w"> </span><span class="nn">His3.Common.Client.Utils</span><span class="p">;</span>
-<span class="k">using</span><span class="w"> </span><span class="nn">C1.WPF.FlexGrid</span><span class="p">;</span>
+    class LogAgent {
+        +namespace His3.Common.LogAgent50
+        +WriteLog()
+        +ConfigureLogging()
+        +HandleLogRotation()
+    }
 
-<span class="c1">// 그래프 기능 사용 시</span>
-<span class="k">using</span><span class="w"> </span><span class="nn">His3.Common.GraphEx</span><span class="p">;</span>
+    GridPrinter --&gt; "uses" SAFModel
+    LogAgent --&gt; "independent" EmptyDependency</code></pre>
+<h2 id="_9">설정 및 초기화<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
+<h3 id="shell">Shell 초기화 시퀀스<a class="headerlink" href="#shell" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>sequenceDiagram
+    participant App as Application
+    participant Shell as EmrShell
+    participant Core as Common.Core
+    participant Utils as Client.Utils
+    participant Bridge as His3.Bridge
 
-<span class="c1">// 인쇄 기능 사용 시  </span>
-<span class="k">using</span><span class="w"> </span><span class="nn">His3.Common.GridPrinter</span><span class="p">;</span>
-</code></pre></div>
-<h3 id="shell_1">Shell 개발<a class="headerlink" href="#shell_1" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><span class="c1">// Shell ViewModel 기본 구조</span>
-<span class="k">using</span><span class="w"> </span><span class="nn">His3.Common.LibraryShell</span><span class="p">;</span>
-
-<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">MainWindowViewModel</span>
-<span class="p">{</span>
-<span class="w">    </span><span class="c1">// 2016-03-31 김도현 작성</span>
-<span class="w">    </span><span class="c1">// Shell 관리 로직</span>
-<span class="p">}</span>
-</code></pre></div>
+    App-&gt;&gt;Shell: Initialize()
+    Shell-&gt;&gt;Core: LoadCoreServices()
+    Core-&gt;&gt;Utils: InitializeUtilities()
+    Utils-&gt;&gt;Bridge: EstablishConnection()
+    Bridge--&gt;&gt;Utils: ConnectionEstablished
+    Utils--&gt;&gt;Core: UtilitiesReady
+    Core--&gt;&gt;Shell: CoreServicesReady
+    Shell--&gt;&gt;App: InitializationComplete</code></pre>
 <div class="admonition tip">
-<p class="admonition-title">개발 참고사항</p>
+<p class="admonition-title">초기화 순서</p>
+<ol>
+<li><strong>Shell 컴포넌트</strong> 초기화</li>
+<li><strong>Common.Core</strong> 서비스 로드</li>
+<li><strong>Client.Utils</strong> 유틸리티 설정</li>
+<li><strong>Bridge</strong> 연결 설정</li>
+<li><strong>모듈별</strong> 초기화 완료</li>
+</ol>
+</div>
+<h2 id="_10">개발 가이드라인<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<h3 id="saf_1">새 모듈 개발시 SAF 활용<a class="headerlink" href="#saf_1" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p><strong>기본 상속 구조</strong>
+   <div class="highlight"><pre><span></span><code><span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">MyDataModel</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SAFModel</span><span class="p">,</span><span class="w"> </span><span class="n">ICloneable</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">ChosNo</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="c1">// 기타 속성들...</span>
+
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">object</span><span class="w"> </span><span class="nf">Clone</span><span class="p">()</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">// 복사 로직 구현</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div></p>
+</li>
+<li>
+<p><strong>Shell 통합</strong></p>
+</li>
+<li>EmrShell을 통한 모듈 등록</li>
+<li>
+<p>공통 네비게이션 및 메뉴 시스템 활용</p>
+</li>
+<li>
+<p><strong>의존성 주입</strong></p>
+</li>
+<li>His3.Common.Client.Utils 참조</li>
+<li>His3.Bridge를 통한 서버 통신</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">베스트 프랙티스</p>
 <ul>
-<li>Common 모듈의 기능을 최대한 재사용하여 코드 중복을 방지하세요</li>
-<li>새로운 공통 기능은 적절한 네임스페이스에 배치하세요</li>
-<li>Shell 시스템을 통해 일관된 UI/UX를 제공하세요</li>
+<li>SAF 프레임워크의 기본 패턴을 따르세요</li>
+<li>공통 컴포넌트를 최대한 활용하세요</li>
+<li>각 사이트별 Executor를 통해 병원별 특화 기능을 구현하세요</li>
 </ul>
 </div>
-<h2 id="_9">성능 및 최적화<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
-<ul>
-<li><strong>크기 효율성</strong>: 962.3MB로 대용량이지만 전체 시스템 대비 합리적 규모</li>
-<li><strong>모듈화</strong>: 기능별로 세분화된 네임스페이스 구조</li>
-<li><strong>재사용성</strong>: 모든 클라이언트 모듈에서 공통으로 활용</li>
-</ul>
 
 
 

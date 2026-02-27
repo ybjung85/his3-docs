@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="세브란스 HIS3 EMR 시스템 코드베이스 문서">
+        <meta name="description" content="uSeverance HIS3 EMR System Codebase Reference">
       
       
       
@@ -25,7 +25,7 @@
     
     
       
-        <title>데이터베이스 - HIS3 개발자 문서</title>
+        <title>Database - HIS3 Developer Documentation</title>
       
     
     
@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#_1" class="md-skip">
+        <a href="#database-layer" class="md-skip">
           콘텐츠로 이동
         </a>
       
@@ -90,7 +90,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="상단/헤더">
-    <a href=".." title="HIS3 개발자 문서" class="md-header__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+    <a href=".." title="HIS3 Developer Documentation" class="md-header__button md-logo" aria-label="HIS3 Developer Documentation" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -104,13 +104,13 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            HIS3 개발자 문서
+            HIS3 Developer Documentation
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              데이터베이스
+              Database
             
           </span>
         </div>
@@ -201,7 +201,7 @@
   
     
   
-  홈
+  Home
 
       </a>
     </li>
@@ -220,7 +220,7 @@
   
     
   
-  아키텍처 개요
+  Architecture
 
       </a>
     </li>
@@ -239,7 +239,7 @@
   
     
   
-  모듈 구조
+  Modules
 
       </a>
     </li>
@@ -258,7 +258,7 @@
   
     
   
-  서버 레이어
+  Server Layer
 
       </a>
     </li>
@@ -277,7 +277,7 @@
   
     
   
-  클라이언트/UI
+  Client/UI Layer
 
       </a>
     </li>
@@ -298,7 +298,7 @@
   
     
   
-  데이터베이스
+  Database
 
       </a>
     </li>
@@ -317,7 +317,64 @@
   
     
   
-  공통 프레임워크
+  Common Framework (SAF)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../model/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Data Model
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../dependencies/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Module Dependencies
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../api/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  API Reference
 
       </a>
     </li>
@@ -336,7 +393,7 @@
   
     
   
-  배포/빌드
+  Deploy/Build
 
       </a>
     </li>
@@ -355,7 +412,7 @@
   
     
   
-  용어 사전
+  Glossary
 
       </a>
     </li>
@@ -384,13 +441,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="HIS3 개발자 문서" class="md-nav__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+    <a href=".." title="HIS3 Developer Documentation" class="md-nav__button md-logo" aria-label="HIS3 Developer Documentation" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    HIS3 개발자 문서
+    HIS3 Developer Documentation
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -409,7 +466,7 @@
   <span class="md-ellipsis">
     
   
-    홈
+    Home
   
 
     
@@ -436,7 +493,7 @@
   <span class="md-ellipsis">
     
   
-    아키텍처 개요
+    Architecture
   
 
     
@@ -463,7 +520,7 @@
   <span class="md-ellipsis">
     
   
-    모듈 구조
+    Modules
   
 
     
@@ -490,7 +547,7 @@
   <span class="md-ellipsis">
     
   
-    서버 레이어
+    Server Layer
   
 
     
@@ -517,7 +574,7 @@
   <span class="md-ellipsis">
     
   
-    클라이언트/UI
+    Client/UI Layer
   
 
     
@@ -553,7 +610,7 @@
   <span class="md-ellipsis">
     
   
-    데이터베이스
+    Database
   
 
     
@@ -571,7 +628,7 @@
   <span class="md-ellipsis">
     
   
-    데이터베이스
+    Database
   
 
     
@@ -597,10 +654,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        개요
+        아키텍처 개요
       
     </span>
   </a>
@@ -608,22 +665,100 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        아키텍처 구조
+        핵심 데이터 모델
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="아키텍처 구조">
+    <nav class="md-nav" aria-label="핵심 데이터 모델">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 처방 관련 모델
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. 처방 관련 모델">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#orddsmodel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OrdDsModel 클래스
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 처방 모델들
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 환자 정보 모델
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 공통 코드 모델
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        전체 데이터 아키텍처
+        서버 레이어 구성
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="서버 레이어 구성">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#his3server-54mb-9969" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        His3.Server 모듈 (54MB, 9,969개 클래스)
       
     </span>
   </a>
@@ -634,7 +769,7 @@
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        모듈별 데이터 구조
+        주요 서버 네임스페이스
       
     </span>
   </a>
@@ -647,34 +782,56 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+  <a href="#api" class="md-nav__link">
     <span class="md-ellipsis">
       
-        주요 데이터 모듈
+        API 컨트롤러 현황
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="주요 데이터 모듈">
+    <nav class="md-nav" aria-label="API 컨트롤러 현황">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#his3server" class="md-nav__link">
+  <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        His3.Server 모듈
+        모듈별 컨트롤러 분포
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="His3.Server 모듈">
-      <ul class="md-nav__list">
+</li>
         
           <li class="md-nav__item">
   <a href="#_7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        서버 모듈 구성
+        주요 컨트롤러 클래스
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="주요 컨트롤러 클래스">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#md-3857-143mb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Md 모듈 (3,857개 컨트롤러, 14.3MB)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sp-2803-111mb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sp 모듈 (2,803개 컨트롤러, 11.1MB)
       
     </span>
   </a>
@@ -683,28 +840,6 @@
         
       </ul>
     </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#his3model" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        His3.Model 모듈
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#his3transfer" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        His3.Transfer 모듈
-      
-    </span>
-  </a>
   
 </li>
         
@@ -717,19 +852,19 @@
   <a href="#_8" class="md-nav__link">
     <span class="md-ellipsis">
       
-        데이터 접근 패턴
+        데이터 전송 레이어
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="데이터 접근 패턴">
+    <nav class="md-nav" aria-label="데이터 전송 레이어">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_9" class="md-nav__link">
+  <a href="#his3transfer-152mb-26164" class="md-nav__link">
     <span class="md-ellipsis">
       
-        서버 데이터 접근 흐름
+        His3.Transfer 모듈 (15.2MB, 26,164개 클래스)
       
     </span>
   </a>
@@ -737,10 +872,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_10" class="md-nav__link">
+  <a href="#_9" class="md-nav__link">
     <span class="md-ellipsis">
       
-        주요 데이터 액세스 레이어
+        전송 모듈 구성
       
     </span>
   </a>
@@ -749,6 +884,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        바코드 데이터 모델
+      
+    </span>
+  </a>
   
 </li>
       
@@ -756,19 +902,30 @@
   <a href="#_11" class="md-nav__link">
     <span class="md-ellipsis">
       
-        도메인별 데이터 관리
+        리포트 데이터 모델
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="도메인별 데이터 관리">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        데이터베이스 연결 및 설정
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="데이터베이스 연결 및 설정">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#cm" class="md-nav__link">
+  <a href="#_13" class="md-nav__link">
     <span class="md-ellipsis">
       
-        공통 관리 (Cm)
+        연결 관리
       
     </span>
   </a>
@@ -776,10 +933,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#hp" class="md-nav__link">
+  <a href="#_14" class="md-nav__link">
     <span class="md-ellipsis">
       
-        원무 관리 (Hp)
+        성능 최적화
       
     </span>
   </a>
@@ -787,32 +944,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#md" class="md-nav__link">
+  <a href="#_15" class="md-nav__link">
     <span class="md-ellipsis">
       
-        진료 관리 (Md)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#mr" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        의무기록 (Mr)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#sp" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        검사 관리 (Sp)
+        트랜잭션 관리
       
     </span>
   </a>
@@ -825,24 +960,69 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_12" class="md-nav__link">
+  <a href="#_16" class="md-nav__link">
     <span class="md-ellipsis">
       
-        데이터베이스 성능 고려사항
+        마이그레이션 및 버전 관리
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="마이그레이션 및 버전 관리">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        스키마 관리
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#_13" class="md-nav__link">
+  <a href="#_18" class="md-nav__link">
     <span class="md-ellipsis">
       
-        확장 고려사항
+        확장성 고려사항
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="확장성 고려사항">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        수평 확장
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        수직 확장
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -868,7 +1048,88 @@
   <span class="md-ellipsis">
     
   
-    공통 프레임워크
+    Common Framework (SAF)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dependencies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module Dependencies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Reference
   
 
     
@@ -895,7 +1156,7 @@
   <span class="md-ellipsis">
     
   
-    배포/빌드
+    Deploy/Build
   
 
     
@@ -922,7 +1183,7 @@
   <span class="md-ellipsis">
     
   
-    용어 사전
+    Glossary
   
 
     
@@ -962,10 +1223,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        개요
+        아키텍처 개요
       
     </span>
   </a>
@@ -973,22 +1234,100 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        아키텍처 구조
+        핵심 데이터 모델
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="아키텍처 구조">
+    <nav class="md-nav" aria-label="핵심 데이터 모델">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 처방 관련 모델
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. 처방 관련 모델">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#orddsmodel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OrdDsModel 클래스
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 처방 모델들
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 환자 정보 모델
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 공통 코드 모델
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        전체 데이터 아키텍처
+        서버 레이어 구성
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="서버 레이어 구성">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#his3server-54mb-9969" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        His3.Server 모듈 (54MB, 9,969개 클래스)
       
     </span>
   </a>
@@ -999,7 +1338,7 @@
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        모듈별 데이터 구조
+        주요 서버 네임스페이스
       
     </span>
   </a>
@@ -1012,34 +1351,56 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+  <a href="#api" class="md-nav__link">
     <span class="md-ellipsis">
       
-        주요 데이터 모듈
+        API 컨트롤러 현황
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="주요 데이터 모듈">
+    <nav class="md-nav" aria-label="API 컨트롤러 현황">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#his3server" class="md-nav__link">
+  <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        His3.Server 모듈
+        모듈별 컨트롤러 분포
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="His3.Server 모듈">
-      <ul class="md-nav__list">
+</li>
         
           <li class="md-nav__item">
   <a href="#_7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        서버 모듈 구성
+        주요 컨트롤러 클래스
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="주요 컨트롤러 클래스">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#md-3857-143mb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Md 모듈 (3,857개 컨트롤러, 14.3MB)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sp-2803-111mb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sp 모듈 (2,803개 컨트롤러, 11.1MB)
       
     </span>
   </a>
@@ -1048,28 +1409,6 @@
         
       </ul>
     </nav>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#his3model" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        His3.Model 모듈
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#his3transfer" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        His3.Transfer 모듈
-      
-    </span>
-  </a>
   
 </li>
         
@@ -1082,19 +1421,19 @@
   <a href="#_8" class="md-nav__link">
     <span class="md-ellipsis">
       
-        데이터 접근 패턴
+        데이터 전송 레이어
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="데이터 접근 패턴">
+    <nav class="md-nav" aria-label="데이터 전송 레이어">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_9" class="md-nav__link">
+  <a href="#his3transfer-152mb-26164" class="md-nav__link">
     <span class="md-ellipsis">
       
-        서버 데이터 접근 흐름
+        His3.Transfer 모듈 (15.2MB, 26,164개 클래스)
       
     </span>
   </a>
@@ -1102,10 +1441,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_10" class="md-nav__link">
+  <a href="#_9" class="md-nav__link">
     <span class="md-ellipsis">
       
-        주요 데이터 액세스 레이어
+        전송 모듈 구성
       
     </span>
   </a>
@@ -1114,6 +1453,17 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        바코드 데이터 모델
+      
+    </span>
+  </a>
   
 </li>
       
@@ -1121,19 +1471,30 @@
   <a href="#_11" class="md-nav__link">
     <span class="md-ellipsis">
       
-        도메인별 데이터 관리
+        리포트 데이터 모델
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="도메인별 데이터 관리">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        데이터베이스 연결 및 설정
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="데이터베이스 연결 및 설정">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#cm" class="md-nav__link">
+  <a href="#_13" class="md-nav__link">
     <span class="md-ellipsis">
       
-        공통 관리 (Cm)
+        연결 관리
       
     </span>
   </a>
@@ -1141,10 +1502,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#hp" class="md-nav__link">
+  <a href="#_14" class="md-nav__link">
     <span class="md-ellipsis">
       
-        원무 관리 (Hp)
+        성능 최적화
       
     </span>
   </a>
@@ -1152,32 +1513,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#md" class="md-nav__link">
+  <a href="#_15" class="md-nav__link">
     <span class="md-ellipsis">
       
-        진료 관리 (Md)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#mr" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        의무기록 (Mr)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#sp" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        검사 관리 (Sp)
+        트랜잭션 관리
       
     </span>
   </a>
@@ -1190,24 +1529,69 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_12" class="md-nav__link">
+  <a href="#_16" class="md-nav__link">
     <span class="md-ellipsis">
       
-        데이터베이스 성능 고려사항
+        마이그레이션 및 버전 관리
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="마이그레이션 및 버전 관리">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        스키마 관리
       
     </span>
   </a>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#_13" class="md-nav__link">
+  <a href="#_18" class="md-nav__link">
     <span class="md-ellipsis">
       
-        확장 고려사항
+        확장성 고려사항
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="확장성 고려사항">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        수평 확장
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        수직 확장
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1228,274 +1612,390 @@
 
 
 
-<h1 id="_1">데이터베이스 레이어<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
-<h2 id="_2">개요<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
-<p>연세의료원 HIS3 시스템의 데이터베이스 레이어는 대규모 의료정보시스템의 핵심 데이터 관리를 담당합니다. 전체 코드베이스 12.29GB 중 Database 폴더가 840.4MB를 차지하며, 93,452개의 SQL 파일이 시스템 전반에 분산되어 있습니다.</p>
-<div class="admonition info">
-<p class="admonition-title">데이터베이스 레이어 규모</p>
-<ul>
-<li><strong>SQL 파일</strong>: 93,452개 (전체 파일 중 최다)</li>
-<li><strong>데이터베이스 폴더</strong>: 840.4MB</li>
-<li><strong>주요 모듈</strong>: His3.Server, His3.Model, His3.Transfer</li>
-</ul>
-</div>
-<h2 id="_3">아키텍처 구조<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<h3 id="_4">전체 데이터 아키텍처<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<h1 id="database-layer">데이터베이스 레이어 (Database Layer)<a class="headerlink" href="#database-layer" title="Permanent link">&para;</a></h1>
+<p>HIS3 시스템의 데이터베이스 레이어는 병원 정보 시스템의 핵심 데이터 관리 구조를 담당합니다. 본 문서는 데이터 모델, 서버 구조, 그리고 주요 컴포넌트들의 구성을 설명합니다.</p>
+<h2 id="_1">아키텍처 개요<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <pre class="mermaid"><code>graph TB
-    subgraph "데이터베이스 레이어"
-        DB[(Database&lt;br/&gt;840.4MB)]
-        SQL[SQL Files&lt;br/&gt;93,452개]
+    subgraph "Client Applications"
+        MDC[MD Clients&lt;br/&gt;진료과]
+        SPC[SP Clients&lt;br/&gt;특진과]
+        HPC[HP Clients&lt;br/&gt;원무과]
+        MRC[MR Clients&lt;br/&gt;의무기록]
     end
 
-    subgraph "서버 레이어"
-        SERVER[His3.Server&lt;br/&gt;9,969개 CS 파일]
-        MODEL[His3.Model&lt;br/&gt;14,130개 CS 파일]
-        TRANSFER[His3.Transfer&lt;br/&gt;26,164개 CS 파일]
+    subgraph "Server Layer"
+        MDS[His3.Md.Server]
+        SPS[His3.Sp.Server]
+        HPS[His3.Hp.Server]
+        MRS[His3.Mr.Server]
+        CMS[His3.Cm.Server]
     end
 
-    subgraph "도메인 모듈"
-        CM[Cm - 공통관리]
-        HP[Hp - 원무]
-        MD[Md - 진료]
-        MR[Mr - 의무기록]
-        SP[Sp - 검사]
-        ZZ[Zz - 시스템]
+    subgraph "Data Models"
+        HM[His3.Model&lt;br/&gt;14,130 Classes]
+        TM[His3.Transfer&lt;br/&gt;26,164 Classes]
     end
 
-    DB --&gt; SERVER
-    SQL --&gt; SERVER
-    SERVER --&gt; MODEL
-    MODEL --&gt; TRANSFER
-
-    SERVER --&gt; CM
-    SERVER --&gt; HP
-    SERVER --&gt; MD
-    SERVER --&gt; MR
-    SERVER --&gt; SP
-    SERVER --&gt; ZZ</code></pre>
-<h3 id="_5">모듈별 데이터 구조<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
-<pre class="mermaid"><code>graph LR
-    subgraph "His3.Server (54MB)"
-        S_CM[Cm - 공통관리]
-        S_HP[Hp - 원무]
-        S_MD[Md - 진료]
-        S_MR[Mr - 의무기록]
-        S_SP[Sp - 검사]
-        S_ZZ[Zz - 시스템]
+    subgraph "Database"
+        HISDB[(HIS Database&lt;br/&gt;93,452 SQL Files)]
     end
 
-    subgraph "His3.Model (45.1MB)"
-        M_CM[Cm - 데이터 모델]
-        M_HP[Hp - 데이터 모델]
-        M_MD[Md - 데이터 모델]
-        M_MR[Mr - 데이터 모델]
-        M_SP[Sp - 데이터 모델]
-        M_ZZ[Zz - 데이터 모델]
-    end
+    MDC --&gt; MDS
+    SPC --&gt; SPS
+    HPC --&gt; HPS
+    MRC --&gt; MRS
 
-    subgraph "His3.Transfer (15.2MB)"
-        T_CM[Cm - 전송 객체]
-        T_HP[Hp - 전송 객체]
-        T_MD[Md - 전송 객체]
-        T_MR[Mr - 전송 객체]
-        T_SP[Sp - 전송 객체]
-        T_ZZ[Zz - 전송 객체]
-    end
+    MDS --&gt; HM
+    SPS --&gt; HM
+    HPS --&gt; HM
+    MRS --&gt; HM
+    CMS --&gt; HM
 
-    S_CM --- M_CM --- T_CM
-    S_HP --- M_HP --- T_HP
-    S_MD --- M_MD --- T_MD
-    S_MR --- M_MR --- T_MR
-    S_SP --- M_SP --- T_SP
-    S_ZZ --- M_ZZ --- T_ZZ</code></pre>
-<h2 id="_6">주요 데이터 모듈<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
-<h3 id="his3server">His3.Server 모듈<a class="headerlink" href="#his3server" title="Permanent link">&para;</a></h3>
-<p>데이터베이스 서버 로직을 담당하는 핵심 모듈입니다.</p>
-<div class="admonition tip">
-<p class="admonition-title">His3.Server 구조</p>
-<ul>
-<li><strong>위치</strong>: <code>src/His3.Server/</code></li>
-<li><strong>크기</strong>: 54MB, 9,969개 C# 파일</li>
-<li><strong>주요 네임스페이스</strong>: <ul>
-<li><code>His3.Cm.Server.CD</code></li>
-<li><code>His3.Hp.Server.Com.Cd</code></li>
-<li><code>His3.Md.Server.Akr.Ab.BlDialAccess</code></li>
-<li><code>His3.Mr.Server</code></li>
-<li><code>His3.Sp.Server.Blo.Et.BldMastMgt</code></li>
-</ul>
-</li>
-</ul>
-</div>
-<h4 id="_7">서버 모듈 구성<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h4>
-<table>
-<thead>
-<tr>
-<th>모듈</th>
-<th>기능</th>
-<th>주요 네임스페이스</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Cm</strong></td>
-<td>공통 코드 관리</td>
-<td><code>His3.Cm.Server.CD</code>, <code>His3.Cm.Server.Cm.Cm</code></td>
-</tr>
-<tr>
-<td><strong>Hp</strong></td>
-<td>원무 업무 처리</td>
-<td><code>His3.Hp.Server.Com.Cd</code></td>
-</tr>
-<tr>
-<td><strong>Md</strong></td>
-<td>진료 데이터 관리</td>
-<td><code>His3.Md.Server.Akr.Ab.BlDialAccess</code></td>
-</tr>
-<tr>
-<td><strong>Mr</strong></td>
-<td>의무기록 관리</td>
-<td><code>His3.Mr.Server</code>, <code>His3.Mr.Server.Amt.Clinical</code></td>
-</tr>
-<tr>
-<td><strong>Sp</strong></td>
-<td>검사 데이터 관리</td>
-<td><code>His3.Sp.Server.Blo.Et.BldMastMgt</code></td>
-</tr>
-<tr>
-<td><strong>Zz</strong></td>
-<td>시스템 관리</td>
-<td><code>His3.Sam.Server.DataGridSampleController</code></td>
-</tr>
-</tbody>
-</table>
-<h3 id="his3model">His3.Model 모듈<a class="headerlink" href="#his3model" title="Permanent link">&para;</a></h3>
-<p>데이터 모델 정의를 담당합니다.</p>
+    HM --&gt; TM
+    TM --&gt; HISDB</code></pre>
 <div class="admonition info">
-<p class="admonition-title">His3.Model 구조</p>
+<p class="admonition-title">데이터베이스 규모</p>
 <ul>
-<li><strong>위치</strong>: <code>src/His3.Model/</code></li>
-<li><strong>크기</strong>: 45.1MB, 14,130개 C# 파일</li>
-<li><strong>특징</strong>: 가장 많은 C# 파일을 보유한 모듈</li>
+<li><strong>SQL 파일 수</strong>: 93,452개</li>
+<li><strong>데이터 모델 클래스</strong>: 14,130개 (His3.Model)</li>
+<li><strong>전송 모델 클래스</strong>: 26,164개 (His3.Transfer)</li>
+<li><strong>데이터베이스 폴더 크기</strong>: 840.4 MB</li>
 </ul>
 </div>
-<pre class="mermaid"><code>pie title His3.Model 도메인 분포
-    "Cm (공통)" : 25
-    "Hp (원무)" : 20
-    "Md (진료)" : 20
-    "Mr (의무기록)" : 15
-    "Sp (검사)" : 15
-    "Zz (시스템)" : 5</code></pre>
-<h3 id="his3transfer">His3.Transfer 모듈<a class="headerlink" href="#his3transfer" title="Permanent link">&para;</a></h3>
-<p>데이터 전송 객체(DTO)를 관리합니다.</p>
-<div class="admonition warning">
-<p class="admonition-title">전송 객체 중요성</p>
-<p>His3.Transfer는 26,164개의 C# 파일을 포함하여 클라이언트-서버 간 데이터 전송의 핵심 역할을 수행합니다.</p>
-</div>
-<h2 id="_8">데이터 접근 패턴<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
-<h3 id="_9">서버 데이터 접근 흐름<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
-<pre class="mermaid"><code>sequenceDiagram
-    participant Client as 클라이언트
-    participant Server as His3.Server
-    participant Model as His3.Model
-    participant DB as 데이터베이스
-    participant Transfer as His3.Transfer
+<h2 id="_2">핵심 데이터 모델<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<h3 id="1">1. 처방 관련 모델<a class="headerlink" href="#1" title="Permanent link">&para;</a></h3>
+<h4 id="orddsmodel">OrdDsModel 클래스<a class="headerlink" href="#orddsmodel" title="Permanent link">&para;</a></h4>
+<pre class="mermaid"><code>classDiagram
+    class OrdDsModel {
+        +IList~OrdTableModel~ OrdTableList
+        +string ALERT
+        +string ChosNo
+        +string TableName
+        +IList~OrdModel~ OrdList
+    }
 
-    Client-&gt;&gt;Server: 데이터 요청
-    Server-&gt;&gt;Model: 모델 객체 생성
-    Model-&gt;&gt;DB: SQL 쿼리 실행
-    DB--&gt;&gt;Model: 결과 데이터
-    Model--&gt;&gt;Transfer: DTO 변환
-    Transfer--&gt;&gt;Server: 전송 객체
-    Server--&gt;&gt;Client: 응답 데이터</code></pre>
-<h3 id="_10">주요 데이터 액세스 레이어<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h3>
+    class OrdTableModel {
+        +IList~OrdTableModel~ OrdTableList
+        +string ALERT
+        +string ChosNo
+        +string TableName
+        +IList~OrdModel~ OrdList
+    }
+
+    class OrdMainModel {
+        +string ChosNo
+        +string NewChosNo
+        +string UnitNo
+        +string NextOrdHm
+        +string LtrmOrdResnCd
+    }
+
+    OrdDsModel --&gt; OrdTableModel
+    OrdTableModel --&gt; OrdMainModel</code></pre>
+<h4 id="_3">주요 처방 모델들<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
 <tr>
-<th>레이어</th>
-<th>역할</th>
-<th>파일 수</th>
+<th>클래스명</th>
+<th>네임스페이스</th>
 <th>주요 기능</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>His3.Server</strong></td>
-<td>비즈니스 로직</td>
-<td>9,969개</td>
-<td>데이터 처리, 검증, 권한 관리</td>
+<td><code>OrdDsModel</code></td>
+<td>His3.Model</td>
+<td>처방 데이터셋 모델</td>
 </tr>
 <tr>
-<td><strong>His3.Model</strong></td>
-<td>데이터 모델</td>
-<td>14,130개</td>
-<td>엔티티 정의, ORM 매핑</td>
+<td><code>OrdMainModel</code></td>
+<td>His3.Model</td>
+<td>처방 메인 정보</td>
 </tr>
 <tr>
-<td><strong>His3.Transfer</strong></td>
-<td>전송 객체</td>
-<td>26,164개</td>
-<td>클라이언트-서버 통신</td>
+<td><code>PreComOrdMain</code></td>
+<td>His3.Model</td>
+<td>처방 사전 공통 정보</td>
+</tr>
+<tr>
+<td><code>OrderMain_OcsMain</code></td>
+<td>His3.Model</td>
+<td>OCS 처방 메인</td>
 </tr>
 </tbody>
 </table>
-<h2 id="_11">도메인별 데이터 관리<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
-<h3 id="cm">공통 관리 (Cm)<a class="headerlink" href="#cm" title="Permanent link">&para;</a></h3>
-<pre class="mermaid"><code>graph TD
-    CM[Cm - 공통관리] --&gt; CD[코드 관리]
-    CM --&gt; AUTH[권한 관리]
-    CM --&gt; COMMON[공통 기능]
+<div class="admonition note">
+<p class="admonition-title">처방 모델 특징</p>
+<p>모든 처방 관련 모델은 <code>SAFModel</code> 기본 클래스를 상속받아 공통 기능을 제공합니다.</p>
+</div>
+<h3 id="2">2. 환자 정보 모델<a class="headerlink" href="#2" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>classDiagram
+    class SelectPatLabCntNewRetrT {
+        +string UnitNo
+        +string PatNm
+        +string LglYmd
+        +string Ward
+        +string SpcRcptYmd
+    }
 
-    CD --&gt; CD_SERVER[His3.Cm.Server.CD]
-    AUTH --&gt; AUTH_SERVER[His3.Cm.Server.Cm.Cm]</code></pre>
-<h3 id="hp">원무 관리 (Hp)<a class="headerlink" href="#hp" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>서버</strong>: <code>His3.Hp.Server.Com.Cd</code></li>
-<li><strong>클라이언트</strong>: 2,708개 C# 파일, 999개 XAML 파일</li>
-<li><strong>주요 기능</strong>: 접수, 수납, 보험 관리</li>
-</ul>
-<h3 id="md">진료 관리 (Md)<a class="headerlink" href="#md" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>서버</strong>: <code>His3.Md.Server.Akr.Ab.BlDialAccess</code></li>
-<li><strong>클라이언트</strong>: 4,459개 C# 파일, 2,163개 XAML 파일</li>
-<li><strong>특징</strong>: 혈액투석 접근 관리 등 전문 의료 기능</li>
-</ul>
-<h3 id="mr">의무기록 (Mr)<a class="headerlink" href="#mr" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>서버</strong>: <code>His3.Mr.Server</code>, <code>His3.Mr.Server.Amt.Clinical</code></li>
-<li><strong>데이터</strong>: <code>His3.Mr.Data.Hise</code></li>
-<li><strong>클라이언트</strong>: 4,339개 C# 파일, 1,685개 XAML 파일</li>
-</ul>
-<h3 id="sp">검사 관리 (Sp)<a class="headerlink" href="#sp" title="Permanent link">&para;</a></h3>
-<ul>
-<li><strong>서버</strong>: <code>His3.Sp.Server.Blo.Et.BldMastMgt</code></li>
-<li><strong>클라이언트</strong>: 3,514개 C# 파일, 1,706개 XAML 파일</li>
-<li><strong>특징</strong>: 혈액 검사 마스터 관리</li>
-</ul>
-<h2 id="_12">데이터베이스 성능 고려사항<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h2>
+    class MRPatInfoModel {
+        +MRPatInfoT MRPatInfo
+        +IList~MRDiagInfoModel~ MRDiagInfo
+        +IList~MROCSDiagInfoModel~ MROCSDiagInfo
+        +IList~MROpInfoModel~ MROpInfo
+        +IList~MROCSOpInfoModel~ MROCSOpInfo
+    }
+
+    class HP_AdmiEmRcpt_7 {
+        +string ChosNo
+        +int CPKey
+        +string AdmiChosNo
+        +string StrYmd
+        +string EndYmd
+    }</code></pre>
+<h3 id="3">3. 공통 코드 모델<a class="headerlink" href="#3" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="c1">// His3.Model 네임스페이스</span>
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">ComCodeModel</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SAFModel</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="n">DateTime</span><span class="w"> </span><span class="n">RgtYmd</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="n">DateTime</span><span class="w"> </span><span class="n">LstUpdYmd</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="n">Chk</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">DivCdName</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SAFModel</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="n">DateTime</span><span class="w"> </span><span class="n">RgtYmd</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="n">DateTime</span><span class="w"> </span><span class="n">LstUpdYmd</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">bool</span><span class="w"> </span><span class="n">Chk</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 id="_4">서버 레이어 구성<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<h3 id="his3server-54mb-9969">His3.Server 모듈 (54MB, 9,969개 클래스)<a class="headerlink" href="#his3server-54mb-9969" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>graph LR
+    subgraph "His3.Server"
+        CM[Cm&lt;br/&gt;공통관리]
+        HP[Hp&lt;br/&gt;원무관리]
+        MD[Md&lt;br/&gt;진료관리]
+        MR[Mr&lt;br/&gt;의무기록]
+        SP[Sp&lt;br/&gt;특진관리]
+        ZZ[Zz&lt;br/&gt;샘플]
+    end
+
+    CM --&gt; |His3.Cm.Server.CD| Database
+    HP --&gt; |His3.Hp.Server.Com| Database
+    MD --&gt; |His3.Md.Server.Akr| Database
+    MR --&gt; |His3.Mr.Server.Amt| Database
+    SP --&gt; |His3.Sp.Server.Blo| Database</code></pre>
+<h3 id="_5">주요 서버 네임스페이스<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>모듈</th>
+<th>네임스페이스</th>
+<th>기능</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cm</strong></td>
+<td><code>His3.Cm.Server.CD</code></td>
+<td>공통 코드 관리</td>
+</tr>
+<tr>
+<td><strong>Hp</strong></td>
+<td><code>His3.Hp.Server.Com.Cd</code></td>
+<td>원무 관리</td>
+</tr>
+<tr>
+<td><strong>Md</strong></td>
+<td><code>His3.Md.Server.Akr.Ab.BlDialAccess</code></td>
+<td>진료 관리</td>
+</tr>
+<tr>
+<td><strong>Mr</strong></td>
+<td><code>His3.Mr.Server.Amt.Clinical</code></td>
+<td>의무기록 관리</td>
+</tr>
+<tr>
+<td><strong>Sp</strong></td>
+<td><code>His3.Sp.Server.Blo.Et.BldMastMgt</code></td>
+<td>특진 관리</td>
+</tr>
+</tbody>
+</table>
 <div class="admonition tip">
-<p class="admonition-title">성능 최적화</p>
-<ul>
-<li><strong>대용량 데이터</strong>: 93,452개의 SQL 파일 관리</li>
-<li><strong>모듈 분리</strong>: 도메인별 독립적 데이터 관리</li>
-<li><strong>전송 최적화</strong>: 26,164개 Transfer 객체를 통한 효율적 통신</li>
-</ul>
+<p class="admonition-title">서버 데이터 접근</p>
+<p>서버 레이어는 <code>His3.Server.Data</code> 네임스페이스를 통해 통합 데이터 접근 인터페이스를 제공합니다.</p>
 </div>
+<h2 id="api">API 컨트롤러 현황<a class="headerlink" href="#api" title="Permanent link">&para;</a></h2>
+<h3 id="_6">모듈별 컨트롤러 분포<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>pie title API 컨트롤러 분포
+    "Md (진료)" : 3857
+    "Sp (특진)" : 2803
+    "Hp (원무)" : 1783
+    "기타" : 1000</code></pre>
+<h3 id="_7">주요 컨트롤러 클래스<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<h4 id="md-3857-143mb">Md 모듈 (3,857개 컨트롤러, 14.3MB)<a class="headerlink" href="#md-3857-143mb" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>ItgrOrdController</strong> (1,316.2KB) - 통합 처방 관리</li>
+<li><strong>WaiPatIF_SaveIFController</strong> (663.2KB) - 대기환자 인터페이스</li>
+<li><strong>SaveOrdMain_OcsMainController</strong> (259.5KB) - OCS 처방 저장</li>
+<li><strong>UpdateWrkShtExec_TretActController</strong> (247.4KB) - 업무시트 실행</li>
+</ul>
+<h4 id="sp-2803-111mb">Sp 모듈 (2,803개 컨트롤러, 11.1MB)<a class="headerlink" href="#sp-2803-111mb" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>SelectHCPrepDelvLstNTxController</strong> (272.9KB) - 배송 목록 조회</li>
+<li><strong>InsertKiosSpcRcptController</strong> (183.6KB) - 키오스크 검체 접수</li>
+<li><strong>DrgMastController</strong> (178.7KB) - 약물 마스터 관리</li>
+<li><strong>CELFacadeController</strong> (159KB) - CEL 파사드</li>
+</ul>
 <div class="admonition warning">
-<p class="admonition-title">개발 시 주의사항</p>
-<ul>
-<li>SQL 파일 수가 매우 많으므로 명명 규칙 준수 필수</li>
-<li>모듈 간 데이터 의존성 최소화</li>
-<li>Transfer 객체를 통한 데이터 전송 표준화</li>
-</ul>
+<p class="admonition-title">성능 고려사항</p>
+<p>대용량 컨트롤러들은 메모리 사용량과 응답 시간에 주의가 필요합니다. 특히 1MB 이상의 컨트롤러는 최적화 검토가 필요합니다.</p>
 </div>
-<h2 id="_13">확장 고려사항<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h2>
-<p>향후 시스템 확장 시 고려해야 할 데이터베이스 레이어 요소:</p>
+<h2 id="_8">데이터 전송 레이어<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<h3 id="his3transfer-152mb-26164">His3.Transfer 모듈 (15.2MB, 26,164개 클래스)<a class="headerlink" href="#his3transfer-152mb-26164" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>sequenceDiagram
+    participant Client as 클라이언트
+    participant Transfer as His3.Transfer
+    participant Model as His3.Model
+    participant Database as 데이터베이스
+
+    Client-&gt;&gt;Transfer: 데이터 요청
+    Transfer-&gt;&gt;Model: 모델 매핑
+    Model-&gt;&gt;Database: SQL 실행
+    Database--&gt;&gt;Model: 결과 반환
+    Model--&gt;&gt;Transfer: DTO 변환
+    Transfer--&gt;&gt;Client: 응답 데이터</code></pre>
+<h3 id="_9">전송 모듈 구성<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>모듈</th>
+<th>클래스 수</th>
+<th>주요 기능</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cm</strong></td>
+<td>~5,000</td>
+<td>공통 데이터 전송</td>
+</tr>
+<tr>
+<td><strong>Hp</strong></td>
+<td>~6,500</td>
+<td>원무 데이터 전송</td>
+</tr>
+<tr>
+<td><strong>Md</strong></td>
+<td>~8,000</td>
+<td>진료 데이터 전송</td>
+</tr>
+<tr>
+<td><strong>Mr</strong></td>
+<td>~4,000</td>
+<td>의무기록 전송</td>
+</tr>
+<tr>
+<td><strong>Sp</strong></td>
+<td>~2,600</td>
+<td>특진 데이터 전송</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_10">바코드 데이터 모델<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><span class="c1">// 바코드 관련 데이터 모델</span>
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">SelectBarCodeData</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SAFModel</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">OrdSeq</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">ChosNo</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">UnitNo</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">ChosGb</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">MainSubInsuNo</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">PreComModel_BarCodeData</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="n">SAFModel</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">long</span><span class="w"> </span><span class="n">OrdSeq</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">ChosNo</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">UnitNo</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">ChosGb</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">MainSubInsuNo</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 id="_11">리포트 데이터 모델<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>classDiagram
+    class AmbOrdRePrtPrintModel {
+        +string SlfKubGb
+        +string ProdConvNm
+        +string OrdProgLoc
+        +string PrtNo
+        +string RcptAmtCmptGb
+    }
+
+    class AmbOrdRePrtListModel {
+        +string Chk
+        +string MediNo
+        +string EnvlNo
+        +string UnitNo
+        +string PatNm
+    }
+
+    class AdmiOrdRePrtYDPrintModel {
+        &lt;&lt;abstract&gt;&gt;
+    }</code></pre>
+<h2 id="_12">데이터베이스 연결 및 설정<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h2>
+<h3 id="_13">연결 관리<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>네임스페이스</strong>: <code>His3.Server.Data</code></li>
+<li><strong>데이터베이스 파일</strong>: 840.4MB (93,452개 SQL 파일)</li>
+<li><strong>연결 풀링</strong>: SAF.Client.Core를 통한 관리</li>
+</ul>
+<h3 id="_14">성능 최적화<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h3>
+<div class="admonition tip">
+<p class="admonition-title">데이터베이스 최적화 가이드</p>
 <ol>
-<li><strong>모듈별 독립성 유지</strong></li>
-<li><strong>표준화된 데이터 접근 패턴</strong></li>
-<li><strong>효율적인 SQL 파일 관리</strong></li>
-<li><strong>도메인 주도 설계(DDD) 원칙 적용</strong></li>
+<li><strong>대용량 쿼리 분할</strong>: 1MB 이상의 컨트롤러 최적화</li>
+<li><strong>인덱스 활용</strong>: 자주 조회되는 컬럼에 인덱스 설정</li>
+<li><strong>캐싱 전략</strong>: 공통 코드는 메모리 캐싱 활용</li>
+<li><strong>연결 풀 관리</strong>: 적절한 연결 수 유지</li>
 </ol>
+</div>
+<h3 id="_15">트랜잭션 관리<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><span class="c1">// 트랜잭션 처리 예시</span>
+<span class="k">public</span><span class="w"> </span><span class="k">class</span><span class="w"> </span><span class="nc">ReturnCodeHost</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="n">ReturnCode</span><span class="w"> </span><span class="n">ReturnCode</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="w">    </span><span class="k">public</span><span class="w"> </span><span class="kt">string</span><span class="w"> </span><span class="n">ReturnMsg</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="k">get</span><span class="p">;</span><span class="w"> </span><span class="k">set</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<h2 id="_16">마이그레이션 및 버전 관리<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h2>
+<h3 id="_17">스키마 관리<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>메타데이터 프로젝트</strong>: <code>HisMetaData</code></li>
+<li><strong>버전 관리</strong>: Git을 통한 SQL 스크립트 관리</li>
+<li><strong>배포</strong>: <code>His3DeployConfigNuspec</code>를 통한 자동 배포</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">데이터베이스 변경 시 주의사항</p>
+<p>데이터베이스 스키마 변경 시 반드시 다음 절차를 따르세요:
+1. 백업 생성
+2. 테스트 환경 검증
+3. 관련 모델 클래스 업데이트
+4. API 컨트롤러 영향도 분석</p>
+</div>
+<h2 id="_18">확장성 고려사항<a class="headerlink" href="#_18" title="Permanent link">&para;</a></h2>
+<h3 id="_19">수평 확장<a class="headerlink" href="#_19" title="Permanent link">&para;</a></h3>
+<ul>
+<li>모듈별 독립적 확장 가능</li>
+<li>마이크로서비스 아키텍처 지원</li>
+</ul>
+<h3 id="_20">수직 확장<a class="headerlink" href="#_20" title="Permanent link">&para;</a></h3>
+<ul>
+<li>대용량 데이터 처리를 위한 인덱스 최적화</li>
+<li>메모리 기반 캐싱 시스템 활용</li>
+</ul>
 
 
 

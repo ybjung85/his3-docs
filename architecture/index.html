@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="세브란스 HIS3 EMR 시스템 코드베이스 문서">
+        <meta name="description" content="uSeverance HIS3 EMR System Codebase Reference">
       
       
       
@@ -25,7 +25,7 @@
     
     
       
-        <title>아키텍처 개요 - HIS3 개발자 문서</title>
+        <title>Architecture - HIS3 Developer Documentation</title>
       
     
     
@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#_1" class="md-skip">
+        <a href="#architecture-overview" class="md-skip">
           콘텐츠로 이동
         </a>
       
@@ -90,7 +90,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="상단/헤더">
-    <a href=".." title="HIS3 개발자 문서" class="md-header__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+    <a href=".." title="HIS3 Developer Documentation" class="md-header__button md-logo" aria-label="HIS3 Developer Documentation" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -104,13 +104,13 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            HIS3 개발자 문서
+            HIS3 Developer Documentation
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              아키텍처 개요
+              Architecture
             
           </span>
         </div>
@@ -201,7 +201,7 @@
   
     
   
-  홈
+  Home
 
       </a>
     </li>
@@ -222,7 +222,7 @@
   
     
   
-  아키텍처 개요
+  Architecture
 
       </a>
     </li>
@@ -241,7 +241,7 @@
   
     
   
-  모듈 구조
+  Modules
 
       </a>
     </li>
@@ -260,7 +260,7 @@
   
     
   
-  서버 레이어
+  Server Layer
 
       </a>
     </li>
@@ -279,7 +279,7 @@
   
     
   
-  클라이언트/UI
+  Client/UI Layer
 
       </a>
     </li>
@@ -298,7 +298,7 @@
   
     
   
-  데이터베이스
+  Database
 
       </a>
     </li>
@@ -317,7 +317,64 @@
   
     
   
-  공통 프레임워크
+  Common Framework (SAF)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../model/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Data Model
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../dependencies/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Module Dependencies
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../api/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  API Reference
 
       </a>
     </li>
@@ -336,7 +393,7 @@
   
     
   
-  배포/빌드
+  Deploy/Build
 
       </a>
     </li>
@@ -355,7 +412,7 @@
   
     
   
-  용어 사전
+  Glossary
 
       </a>
     </li>
@@ -384,13 +441,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="HIS3 개발자 문서" class="md-nav__button md-logo" aria-label="HIS3 개발자 문서" data-md-component="logo">
+    <a href=".." title="HIS3 Developer Documentation" class="md-nav__button md-logo" aria-label="HIS3 Developer Documentation" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    HIS3 개발자 문서
+    HIS3 Developer Documentation
   </label>
   
   <ul class="md-nav__list" data-md-scrollfix>
@@ -409,7 +466,7 @@
   <span class="md-ellipsis">
     
   
-    홈
+    Home
   
 
     
@@ -445,7 +502,7 @@
   <span class="md-ellipsis">
     
   
-    아키텍처 개요
+    Architecture
   
 
     
@@ -463,7 +520,7 @@
   <span class="md-ellipsis">
     
   
-    아키텍처 개요
+    Architecture
   
 
     
@@ -489,7 +546,7 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         시스템 규모
@@ -500,7 +557,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         전체 아키텍처
@@ -511,22 +568,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        핵심 모듈 구조
+        모듈별 구성
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="핵심 모듈 구조">
+    <nav class="md-nav" aria-label="모듈별 구성">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#1-display-systems" class="md-nav__link">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. 디스플레이 시스템 (Display Systems)
+        주요 도메인 모듈
       
     </span>
   </a>
@@ -534,10 +591,55 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2-common" class="md-nav__link">
+  <a href="#common" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. 공통 라이브러리 (Common)
+        공통 모듈 (Common)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="공통 모듈 (Common)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        공통 모듈 상세
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        서버 아키텍처
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="서버 아키텍처">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#his3server-54-mb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        His3.Server 구조 (54 MB)
       
     </span>
   </a>
@@ -545,32 +647,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#3-business-modules" class="md-nav__link">
+  <a href="#api-controller" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. 업무 모듈 (Business Modules)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. 서버 및 데이터 계층
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#5" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. 리포트 시스템
+        API Controller 분포
       
     </span>
   </a>
@@ -583,7 +663,130 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        데이터 모델 아키텍처
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="데이터 모델 아키텍처">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#his3model-451-mb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        His3.Model 구조 (45.1 MB)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        핵심 데이터 모델
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="핵심 데이터 모델">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 모델 클래스
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        의존성 구조
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="의존성 구조">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        프로젝트 의존성 매트릭스
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 및 관리 도구
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="배포 및 관리 도구">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 관련 컴포넌트
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        전용 디스플레이 시스템
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
     <span class="md-ellipsis">
       
         기술 스택
@@ -591,16 +794,33 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+    <nav class="md-nav" aria-label="기술 스택">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
     <span class="md-ellipsis">
       
-        배포 및 관리
+        개발 환경
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 라이브러리
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -626,7 +846,7 @@
   <span class="md-ellipsis">
     
   
-    모듈 구조
+    Modules
   
 
     
@@ -653,7 +873,7 @@
   <span class="md-ellipsis">
     
   
-    서버 레이어
+    Server Layer
   
 
     
@@ -680,7 +900,7 @@
   <span class="md-ellipsis">
     
   
-    클라이언트/UI
+    Client/UI Layer
   
 
     
@@ -707,7 +927,7 @@
   <span class="md-ellipsis">
     
   
-    데이터베이스
+    Database
   
 
     
@@ -734,7 +954,88 @@
   <span class="md-ellipsis">
     
   
-    공통 프레임워크
+    Common Framework (SAF)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Model
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dependencies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module Dependencies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API Reference
   
 
     
@@ -761,7 +1062,7 @@
   <span class="md-ellipsis">
     
   
-    배포/빌드
+    Deploy/Build
   
 
     
@@ -788,7 +1089,7 @@
   <span class="md-ellipsis">
     
   
-    용어 사전
+    Glossary
   
 
     
@@ -828,7 +1129,7 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         시스템 규모
@@ -839,7 +1140,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
         전체 아키텍처
@@ -850,22 +1151,22 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        핵심 모듈 구조
+        모듈별 구성
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="핵심 모듈 구조">
+    <nav class="md-nav" aria-label="모듈별 구성">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#1-display-systems" class="md-nav__link">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        1. 디스플레이 시스템 (Display Systems)
+        주요 도메인 모듈
       
     </span>
   </a>
@@ -873,10 +1174,55 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#2-common" class="md-nav__link">
+  <a href="#common" class="md-nav__link">
     <span class="md-ellipsis">
       
-        2. 공통 라이브러리 (Common)
+        공통 모듈 (Common)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="공통 모듈 (Common)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        공통 모듈 상세
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        서버 아키텍처
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="서버 아키텍처">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#his3server-54-mb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        His3.Server 구조 (54 MB)
       
     </span>
   </a>
@@ -884,32 +1230,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#3-business-modules" class="md-nav__link">
+  <a href="#api-controller" class="md-nav__link">
     <span class="md-ellipsis">
       
-        3. 업무 모듈 (Business Modules)
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#4" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        4. 서버 및 데이터 계층
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#5" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. 리포트 시스템
+        API Controller 분포
       
     </span>
   </a>
@@ -922,7 +1246,130 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        데이터 모델 아키텍처
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="데이터 모델 아키텍처">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#his3model-451-mb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        His3.Model 구조 (45.1 MB)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        핵심 데이터 모델
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="핵심 데이터 모델">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 모델 클래스
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        의존성 구조
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="의존성 구조">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        프로젝트 의존성 매트릭스
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 및 관리 도구
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="배포 및 관리 도구">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        배포 관련 컴포넌트
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        전용 디스플레이 시스템
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
     <span class="md-ellipsis">
       
         기술 스택
@@ -930,16 +1377,33 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+    <nav class="md-nav" aria-label="기술 스택">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
     <span class="md-ellipsis">
       
-        배포 및 관리
+        개발 환경
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        주요 라이브러리
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -960,163 +1424,449 @@
 
 
 
-<h1 id="_1">아키텍처 개요<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
-<h2 id="_2">시스템 규모<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
-<p>YI(연세의료원) 병원정보시스템은 <strong>12.29 GB</strong> 규모의 대형 C# WPF 기반 시스템입니다.</p>
+<h1 id="architecture-overview">Architecture Overview<a class="headerlink" href="#architecture-overview" title="Permanent link">&para;</a></h1>
+<p>HIS3 EMR 시스템의 전체 아키텍처 개요를 제공합니다. 이 문서는 시스템의 구조, 주요 컴포넌트, 모듈 간 관계를 설명합니다.</p>
+<h2 id="_1">시스템 규모<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
 <div class="admonition info">
 <p class="admonition-title">프로젝트 규모</p>
 <ul>
+<li><strong>전체 크기</strong>: 12.29 GB</li>
 <li><strong>C# 파일</strong>: 77,227개</li>
 <li><strong>XAML 파일</strong>: 7,520개  </li>
 <li><strong>SQL 파일</strong>: 93,452개</li>
-<li><strong>총 용량</strong>: 12.29 GB</li>
+<li><strong>분석 일자</strong>: 2026-02-26</li>
 </ul>
 </div>
-<h2 id="_3">전체 아키텍처<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<pre class="mermaid"><code>graph TD
-    A[YI Hospital Information System] --&gt; B[src/ - 9.53 GB]
-    A --&gt; C[Database/ - 840 MB]
-    A --&gt; D[lib/ - 527 MB]
-    A --&gt; E[전산자료/ - 476 MB]
-    A --&gt; F[test/ - 434 MB]
-    A --&gt; G[tools/ - 389 MB]
+<h2 id="_2">전체 아키텍처<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<pre class="mermaid"><code>graph TB
+    Client[클라이언트 애플리케이션] --&gt; Common[공통 모듈]
+    Client --&gt; Domain[도메인 모듈]
+    Domain --&gt; Server[서버 레이어]
+    Server --&gt; Model[데이터 모델]
+    Server --&gt; Database[(데이터베이스)]
 
-    B --&gt; H[Core Modules]
-    B --&gt; I[Display Systems]
-    B --&gt; J[Common Libraries]
-    B --&gt; K[Reports]
+    subgraph "클라이언트 레이어"
+        Md[Md - 진료]
+        Sp[Sp - 검사]
+        Hp[Hp - 원무]
+        Mr[Mr - 의무기록]
+        Sam[Sam - 샘플]
+    end
 
-    H --&gt; L[His3.Server]
-    H --&gt; M[His3.Model]
-    H --&gt; N[His3.Transfer]
+    subgraph "공통 모듈"
+        Utils[His3.Common.Client.Utils]
+        Core[His3.Common.Core]
+        Shell[His3.Common.EmrShell]
+        GraphEx[His3.Common.GraphEx]
+    end
 
-    I --&gt; O[YI_DI - 4.81 GB]
-    I --&gt; P[YI_SeveranceDisplay - 2.73 GB]
-    I --&gt; Q[SC_DI - 93.5 MB]</code></pre>
-<h2 id="_4">핵심 모듈 구조<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
-<h3 id="1-display-systems">1. 디스플레이 시스템 (Display Systems)<a class="headerlink" href="#1-display-systems" title="Permanent link">&para;</a></h3>
-<p>시스템에서 가장 큰 비중을 차지하는 디스플레이 관련 모듈들입니다.</p>
+    subgraph "서버 레이어"
+        ServerMd[His3.Md.Server]
+        ServerSp[His3.Sp.Server]
+        ServerHp[His3.Hp.Server]
+        ServerMr[His3.Mr.Server]
+    end</code></pre>
+<h2 id="_3">모듈별 구성<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<h3 id="_4">주요 도메인 모듈<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>모듈</th>
+<th>크기</th>
+<th>역할</th>
+<th>C# 파일 수</th>
+<th>XAML 파일 수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Md</strong></td>
+<td>166.1 MB</td>
+<td>진료 관련 기능</td>
+<td>4,459</td>
+<td>2,163</td>
+</tr>
+<tr>
+<td><strong>Sp</strong></td>
+<td>124.9 MB</td>
+<td>검사 관련 기능</td>
+<td>3,514</td>
+<td>1,706</td>
+</tr>
+<tr>
+<td><strong>Hp</strong></td>
+<td>103.7 MB</td>
+<td>원무 관련 기능</td>
+<td>2,708</td>
+<td>999</td>
+</tr>
+<tr>
+<td><strong>Mr</strong></td>
+<td>88.2 MB</td>
+<td>의무기록 관리</td>
+<td>4,339</td>
+<td>1,685</td>
+</tr>
+<tr>
+<td><strong>Sam</strong></td>
+<td>37.2 MB</td>
+<td>샘플/예제 코드</td>
+<td>254</td>
+<td>134</td>
+</tr>
+</tbody>
+</table>
+<h3 id="common">공통 모듈 (Common)<a class="headerlink" href="#common" title="Permanent link">&para;</a></h3>
 <div class="admonition tip">
-<p class="admonition-title">디스플레이 모듈 특징</p>
-<p>전체 소스코드의 약 <strong>78%</strong>를 차지하며, 대형 전광판 및 미디어월 시스템을 담당합니다.</p>
+<p class="admonition-title">공통 모듈 특징</p>
+<p><strong>Common</strong> 폴더는 962.3 MB 규모로 전체 시스템의 핵심 공통 기능을 제공합니다.</p>
 </div>
+<pre class="mermaid"><code>classDiagram
+    class His3Common {
+        +Client.Utils
+        +Core
+        +EmrShell
+        +GraphEx
+        +GridPrinter
+        +Host32
+        +HostShell
+        +LibraryShell
+    }
+
+    class ClientUtils {
+        +namespace His3.Common.Client.Utils
+        +namespace His3.Common.Core
+    }
+
+    class Core {
+        +namespace His3.Common.Core
+    }
+
+    class EmrShell {
+        +namespace His3.Common.EmrShell
+    }
+
+    His3Common --&gt; ClientUtils
+    His3Common --&gt; Core
+    His3Common --&gt; EmrShell</code></pre>
+<h4 id="_5">공통 모듈 상세<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>프로젝트</th>
+<th>네임스페이스</th>
+<th>역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>His3.Common.Client.Utils</code></td>
+<td><code>His3.Common.Client.Utils</code>, <code>His3.Common.Core</code></td>
+<td>클라이언트 유틸리티</td>
+</tr>
+<tr>
+<td><code>His3.Common.Core</code></td>
+<td><code>His3.Common.Core</code></td>
+<td>핵심 공통 기능</td>
+</tr>
+<tr>
+<td><code>His3.Common.EmrShell</code></td>
+<td><code>His3.Common.EmrShell</code></td>
+<td>EMR 쉘 환경</td>
+</tr>
+<tr>
+<td><code>His3.Common.GraphEx</code></td>
+<td><code>His3.Common.GraphEx</code></td>
+<td>그래프 확장 기능</td>
+</tr>
+<tr>
+<td><code>His3.Common.Host32</code></td>
+<td><code>His3.Common.Host32</code>, <code>His3.Host32Server.Controllers</code></td>
+<td>32비트 호스트 서비스</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_6">서버 아키텍처<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
+<h3 id="his3server-54-mb">His3.Server 구조 (54 MB)<a class="headerlink" href="#his3server-54-mb" title="Permanent link">&para;</a></h3>
 <pre class="mermaid"><code>graph LR
-    A[Display Systems] --&gt; B[YI_DI&lt;br/&gt;4.81 GB]
-    A --&gt; C[YI_SeveranceDisplay&lt;br/&gt;2.73 GB]
-    A --&gt; D[SC_DI&lt;br/&gt;93.5 MB]
+    subgraph "His3.Server"
+        ServerCm[Cm - 공통 서비스]
+        ServerHis3[His3 - 핵심 서비스]
+        ServerHp[Hp - 원무 서버]
+        ServerMd[Md - 진료 서버]
+        ServerMr[Mr - 의무기록 서버]
+        ServerSp[Sp - 검사 서버]
+    end
 
-    B --&gt; E[YUHS.Emboard.Client]
-    B --&gt; F[YUHS.Emboard.MediaWall.Client]
-    B --&gt; G[YUHS.Emboard.Server.WinUI]
-    B --&gt; H[severanceDisplay]
-
-    C --&gt; I[1층대형전광판dat파일]
-    C --&gt; J[Doctor_17/Doctor_55]</code></pre>
-<h3 id="2-common">2. 공통 라이브러리 (Common)<a class="headerlink" href="#2-common" title="Permanent link">&para;</a></h3>
-<p>재사용 가능한 공통 컴포넌트들을 제공합니다.</p>
-<pre class="mermaid"><code>graph TD
-    A[Common - 962.3 MB] --&gt; B[His3.Common.Client.Utils]
-    A --&gt; C[His3.Common.Core]
-    A --&gt; D[His3.Common.EmergencyShell]
-    A --&gt; E[His3.Common.EmrShell]
-    A --&gt; F[His3.Common.Executor]
-    A --&gt; G[His3.Common.GraphEx]
-    A --&gt; H[His3.Common.GridPrinter]
-    A --&gt; I[His3.Common.Host32]
-
-    B --&gt; J[Excel IO Extensions]
-    C --&gt; K[Core Utilities]
-    F --&gt; L[YuhsExecutor]
-    G --&gt; M[Graph Extensions]
-    H --&gt; N[Grid Printer]
-    I --&gt; O[Host32Server Controllers]</code></pre>
-<p><strong>주요 네임스페이스:</strong>
-- <code>His3.Common.Client.Utils</code>
-- <code>His3.Common.Core</code>
-- <code>His3.Common.EmergencyShell</code>
-- <code>YuhsExecutor</code></p>
-<h3 id="3-business-modules">3. 업무 모듈 (Business Modules)<a class="headerlink" href="#3-business-modules" title="Permanent link">&para;</a></h3>
-<pre class="mermaid"><code>graph TD
-    A[Business Modules] --&gt; B[Md - 의료진&lt;br/&gt;166.1 MB]
-    A --&gt; C[Sp - 검사&lt;br/&gt;124.9 MB]  
-    A --&gt; D[Hp - 원무&lt;br/&gt;103.7 MB]
-    A --&gt; E[Mr - 의무기록&lt;br/&gt;88.2 MB]
-
-    B --&gt; F[Client, Akr, Ced, Com&lt;br/&gt;Common, Far, Inf, Mas]
-    C --&gt; G[Client, Blo, Bridge&lt;br/&gt;Cel, Common, Hea, Inj, Lab]
-    D --&gt; H[Client, Afe, Com, Common&lt;br/&gt;Cti, Dms, Edis, Em]
-    E --&gt; I[Client, Adm, Amt, Car&lt;br/&gt;Cdr, Com, Common, Cop]</code></pre>
-<div class="admonition info">
-<p class="admonition-title">업무 모듈 분류</p>
-<ul>
-<li><strong>Md (Medical)</strong>: 의료진 관련 업무 (4,459개 C# 파일)</li>
-<li><strong>Sp (Special)</strong>: 검사 관련 업무 (3,514개 C# 파일)</li>
-<li><strong>Hp (Hospital)</strong>: 원무 관련 업무 (2,708개 C# 파일)</li>
-<li><strong>Mr (Medical Record)</strong>: 의무기록 관련 업무 (4,339개 C# 파일)</li>
-</ul>
+    ServerCm --&gt; Database[(Database)]
+    ServerHis3 --&gt; Database
+    ServerHp --&gt; Database
+    ServerMd --&gt; Database
+    ServerMr --&gt; Database
+    ServerSp --&gt; Database</code></pre>
+<h3 id="api-controller">API Controller 분포<a class="headerlink" href="#api-controller" title="Permanent link">&para;</a></h3>
+<div class="admonition note">
+<p class="admonition-title">API Controller 통계</p>
+<p>총 <strong>9,969개</strong>의 C# 파일로 구성된 서버 레이어</p>
 </div>
-<h3 id="4">4. 서버 및 데이터 계층<a class="headerlink" href="#4" title="Permanent link">&para;</a></h3>
-<pre class="mermaid"><code>graph LR
-    A[Data Layer] --&gt; B[His3.Server&lt;br/&gt;54 MB]
-    A --&gt; C[His3.Model&lt;br/&gt;45.1 MB]
-    A --&gt; D[His3.Transfer&lt;br/&gt;15.2 MB]
+<table>
+<thead>
+<tr>
+<th>모듈</th>
+<th>Controller 수</th>
+<th>총 크기</th>
+<th>주요 Controller</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Md</strong></td>
+<td>3,857</td>
+<td>14,663.7 KB</td>
+<td><code>ItgrOrdController</code> (1,316.2KB)</td>
+</tr>
+<tr>
+<td><strong>Sp</strong></td>
+<td>2,803</td>
+<td>11,350.1 KB</td>
+<td><code>SelectHCPrepDelvLstNTxController</code> (272.9KB)</td>
+</tr>
+<tr>
+<td><strong>Hp</strong></td>
+<td>1,783</td>
+<td>-</td>
+<td><code>WaiPatIF_SaveIFController</code> (663.2KB)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_7">데이터 모델 아키텍처<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<h3 id="his3model-451-mb">His3.Model 구조 (45.1 MB)<a class="headerlink" href="#his3model-451-mb" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>classDiagram
+    class His3Model {
+        +Cm: 공통 모델
+        +Hp: 원무 모델
+        +Md: 진료 모델
+        +Mr: 의무기록 모델
+        +Sp: 검사 모델
+        +Zz: 기타 모델
+    }
 
-    B --&gt; E[9,969개 C# 파일]
-    C --&gt; F[14,130개 C# 파일]
-    D --&gt; G[26,164개 C# 파일]
+    class OrdDsModel {
+        +IList~OrdTableModel~ OrdTableList
+        +string ALERT
+        +string ChosNo
+        +string TableName
+        +IList~OrdModel~ OrdList
+    }
 
-    B --&gt; H[Cm, Hp, Md, Mr, Sp, Zz]
-    C --&gt; I[업무별 모델 정의]
-    D --&gt; J[데이터 전송 객체]</code></pre>
-<p><strong>His3.Server 주요 네임스페이스:</strong>
-- <code>His3.Cm.Server.CD</code>
-- <code>His3.Hp.Server.Com.Cd</code>
-- <code>His3.Md.Server.Akr.Ab.BlDialAccess</code>
-- <code>His3.Mr.Server.Amt.Clinical</code>
-- <code>His3.Sp.Server.Blo.Et.BldMastMgt</code></p>
-<h3 id="5">5. 리포트 시스템<a class="headerlink" href="#5" title="Permanent link">&para;</a></h3>
-<pre class="mermaid"><code>graph TD
-    A[OZReport - 141.1 MB] --&gt; B[CM - 공통]
-    A --&gt; C[HP - 원무]
-    A --&gt; D[MD - 의료진]
-    A --&gt; E[MR - 의무기록]
-    A --&gt; F[SP - 검사]
-    A --&gt; G[DMS - 문서관리]
-    A --&gt; H[FEE - 수가]
-    A --&gt; I[Image - 이미지]</code></pre>
-<h2 id="_5">기술 스택<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+    class ComCodeModel {
+        +DateTime RgtYmd
+        +DateTime LstUpdYmd
+        +bool Chk
+    }
+
+    class OrdMainModel {
+        +string ChosNo
+        +string NewChosNo
+        +string UnitNo
+        +string NextOrdHm
+        +string LtrmOrdResnCd
+    }
+
+    His3Model --&gt; OrdDsModel
+    His3Model --&gt; ComCodeModel
+    His3Model --&gt; OrdMainModel</code></pre>
+<h3 id="_8">핵심 데이터 모델<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
 <div class="admonition warning">
-<p class="admonition-title">주요 기술 구성</p>
-<ul>
-<li><strong>UI Framework</strong>: WPF (XAML 7,520개 파일)</li>
-<li><strong>개발언어</strong>: C# (.NET Framework)</li>
-<li><strong>데이터베이스</strong>: SQL Server (93,452개 SQL 파일)</li>
-<li><strong>리포트</strong>: OZ Report</li>
-<li><strong>그리드</strong>: C1.WPF.FlexGrid</li>
-<li><strong>IoC Container</strong>: LightInject</li>
-<li><strong>미디어</strong>: 대형 전광판, 미디어월 시스템</li>
-</ul>
+<p class="admonition-title">모델 설계 주의사항</p>
+<p>모든 주요 모델은 <code>SAFModel</code> 기반 클래스를 상속하여 일관된 데이터 처리 방식을 제공합니다.</p>
 </div>
-<h2 id="_6">배포 및 관리<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
+<h4 id="_9">주요 모델 클래스<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>클래스명</th>
+<th>상속</th>
+<th>주요 속성</th>
+<th>역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>OrdDsModel</code></td>
+<td>-</td>
+<td><code>OrdTableList</code>, <code>ChosNo</code>, <code>ALERT</code></td>
+<td>처방 데이터셋</td>
+</tr>
+<tr>
+<td><code>ComCodeModel</code></td>
+<td><code>SAFModel</code></td>
+<td><code>RgtYmd</code>, <code>LstUpdYmd</code>, <code>Chk</code></td>
+<td>공통 코드</td>
+</tr>
+<tr>
+<td><code>PreComOrdMain</code></td>
+<td><code>SAFModel, ICloneable</code></td>
+<td><code>ChosNo</code>, <code>NewChosNo</code>, <code>UnitNo</code></td>
+<td>사전 처방</td>
+</tr>
+<tr>
+<td><code>OrdMainModel</code></td>
+<td><code>SAFModel, ICloneable</code></td>
+<td><code>ChosNo</code>, <code>UnitNo</code>, <code>NextOrdHm</code></td>
+<td>주 처방 정보</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_10">의존성 구조<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
 <pre class="mermaid"><code>graph TD
-    A[Deploy &amp; Management] --&gt; B[His3DeployConfigNuspec&lt;br/&gt;90.7 MB]
-    A --&gt; C[His3DeployLauncher&lt;br/&gt;22.9 MB]
+    Client[클라이언트 모듈] --&gt; CommonUtils[His3.Common.Client.Utils]
+    Client --&gt; CommonCore[His3.Common.Core]
 
-    B --&gt; D[ConfigFiles]
-    B --&gt; E[Third-party Dlls]
-    B --&gt; F[AvalonEdit, BarCodePrint&lt;br/&gt;BedsideMonitor, etc.]
+    CommonUtils --&gt; Bridge[His3.Bridge]
+    CommonUtils --&gt; ModelClient[His3.Model.Client]
+    CommonUtils --&gt; Model[His3.Model]
+    CommonUtils --&gt; Transfer[His3.Transfer]
 
-    C --&gt; G[Event Handling]
-    C --&gt; H[Deployment Helpers]
-    C --&gt; I[Logging System]</code></pre>
-<div class="admonition tip">
-<p class="admonition-title">샘플 및 테스트</p>
-<ul>
-<li><strong>Sam 모듈</strong>: UI 샘플 및 XAML 파싱 (37.2 MB)</li>
-<li><strong>test 폴더</strong>: 433.5 MB 규모의 테스트 코드</li>
-</ul>
+    CommonCore --&gt; SAFClient[SAF.Client.Core]
+    CommonCore --&gt; SAFModel[SAF.Model]
+
+    EmrShell[His3.Common.EmrShell] --&gt; Bridge
+    EmrShell --&gt; ModelClient
+    EmrShell --&gt; Model
+    EmrShell --&gt; Transfer</code></pre>
+<h3 id="_11">프로젝트 의존성 매트릭스<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>프로젝트</th>
+<th>His3.Bridge</th>
+<th>His3.Model</th>
+<th>His3.Transfer</th>
+<th>SAF.Model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>His3.Common.Client.Utils</code></td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td><code>His3.Common.EmrShell</code></td>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+</tr>
+<tr>
+<td><code>His3.Common.GraphEx</code></td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td><code>His3.Common.Host32</code></td>
+<td>-</td>
+<td>✓</td>
+<td>✓</td>
+<td>-</td>
+</tr>
+<tr>
+<td><code>YuhsExecutor</code></td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>✓</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_12">배포 및 관리 도구<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h2>
+<h3 id="_13">배포 관련 컴포넌트<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>컴포넌트</th>
+<th>크기</th>
+<th>역할</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>His3DeployConfigNuspec</code></td>
+<td>90.7 MB</td>
+<td>NuGet 패키지 구성</td>
+</tr>
+<tr>
+<td><code>His3DeployLauncher</code></td>
+<td>22.9 MB</td>
+<td>애플리케이션 런처</td>
+</tr>
+<tr>
+<td><code>His3.Transfer</code></td>
+<td>15.2 MB</td>
+<td>데이터 전송 레이어</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_14">전용 디스플레이 시스템<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">대형 전광판 시스템</p>
+<p>별도의 디스플레이 시스템이 구축되어 있습니다.</p>
 </div>
-<p>이 아키텍처는 대형 병원의 복잡한 업무 프로세스를 지원하며, 특히 대형 디스플레이 시스템과 다양한 의료 업무 모듈들이 유기적으로 연결된 구조를 보여줍니다.</p>
+<table>
+<thead>
+<tr>
+<th>시스템</th>
+<th>크기</th>
+<th>주요 기능</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>YI_DI</code></td>
+<td>4,814.2 MB</td>
+<td>대형 전광판 관리</td>
+</tr>
+<tr>
+<td><code>YI_SeveranceDisplay</code></td>
+<td>2,732 MB</td>
+<td>세브란스 전용 디스플레이</td>
+</tr>
+<tr>
+<td><code>SC_DI</code></td>
+<td>93.5 MB</td>
+<td>공통 디스플레이 인터페이스</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_15">기술 스택<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h2>
+<h3 id="_16">개발 환경<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>.NET Framework/Core</strong>: C# 기반 애플리케이션</li>
+<li><strong>WPF</strong>: 데스크톱 UI (XAML 7,520개 파일)</li>
+<li><strong>ASP.NET Core</strong>: 웹 API 서버</li>
+<li><strong>SQL Server</strong>: 데이터베이스 (SQL 파일 93,452개)</li>
+</ul>
+<h3 id="_17">주요 라이브러리<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h3>
+<div class="admonition tip">
+<p class="admonition-title">외부 라이브러리</p>
+<p><code>lib</code> 폴더(527.4 MB)에 다양한 서드파티 라이브러리들이 포함되어 있습니다.</p>
+</div>
+<pre class="mermaid"><code>graph LR
+    subgraph "External Libraries"
+        AvalonEdit[AvalonEdit - 텍스트 에디터]
+        BarCode[BarCodePrint - 바코드 출력]
+        Bounce[BouncyCastle - 암호화]
+        PACS[BrowserForPACS - PACS 연동]
+    end
+
+    subgraph "Report System"
+        OZReport[OZReport - 리포트 엔진]
+    end</code></pre>
 
 
 
